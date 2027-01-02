@@ -1337,3 +1337,1339 @@ date,district_name,station_name,total,latitude,longitude
 01-01-2027,Virudhunagar,Kottaiyur,0.0,9.65,77.7
 01-01-2027,Virudhunagar,Watrap ARG,0.0,9.64,77.63
 01-01-2027,Virudhunagar,Sattur AWS,0.0,9.36,77.92
+02-01-2027,Ariyalur,Kattathur North,0.0,11.3,79.34
+02-01-2027,Ariyalur,Irumbilikurichi,0.0,11.2,79.22
+02-01-2027,Ariyalur,Ariyalur ARG,0.0,11.14,79.08
+02-01-2027,Ariyalur,Elakkurichy,0.0,10.95,79.17
+02-01-2027,Ariyalur,T.Palur,0.0,11.1,79.37
+02-01-2027,Ariyalur,Keelapalur,0.0,11.04,79.07
+02-01-2027,Ariyalur,Melakaruppur,0.0,11.05,79.1
+02-01-2027,Ariyalur,Vikramangalam,0.0,11.04,79.23
+02-01-2027,Ariyalur,Thirumanur,0.0,10.93,79.1
+02-01-2027,Ariyalur,Elanthaikudam,0.0,10.93,79.03
+02-01-2027,Ariyalur,Kuvagam,0.0,11.28,79.28
+02-01-2027,Ariyalur,Namangunam,0.0,11.28,79.12
+02-01-2027,Ariyalur,Asaveevankudikadu,0.0,11.32,79.21
+02-01-2027,Ariyalur,Amanakanthondi,0.0,11.21,79.41
+02-01-2027,Ariyalur,Suthamalli,0.0,11.1,79.27
+02-01-2027,Ariyalur,Meensurutty,0.0,11.24,79.48
+02-01-2027,Ariyalur,Udayarpalayam,0.0,11.19,79.29
+02-01-2027,Ariyalur,Andimadam,0.0,11.33,79.36
+02-01-2027,Ariyalur,Sathamangalam,0.0,11.0,79.08
+02-01-2027,Chengalpattu,Chengalpattu TNDRRA ARG,17.6,12.67,79.98
+02-01-2027,Chengalpattu,Palur,0.0,12.76,79.91
+02-01-2027,Chengalpattu,Singaperumalkoil,0.0,12.77,80.01
+02-01-2027,Chengalpattu,Cheyyur,0.0,12.35,80.0
+02-01-2027,Chengalpattu,Kovathur,0.0,12.45,80.11
+02-01-2027,Chengalpattu,Pavunjur,0.0,12.45,80.01
+02-01-2027,Chengalpattu,Chithamur,0.0,12.41,79.89
+02-01-2027,Chengalpattu,Kokkarathangal,0.0,12.34,79.93
+02-01-2027,Chengalpattu,Acharapakkam,0.0,12.4,79.81
+02-01-2027,Chengalpattu,Athur,0.0,12.35,79.8
+02-01-2027,Chengalpattu,Zamin Endathur,0.0,12.46,79.93
+02-01-2027,Chengalpattu,L.Endathur,0.0,12.52,79.77
+02-01-2027,Chengalpattu,Kavathur,0.0,12.5,79.95
+02-01-2027,Chengalpattu,Perumbakkam,0.0,12.51,79.81
+02-01-2027,Chengalpattu,Mamandur,0.0,12.66,79.94
+02-01-2027,Chengalpattu,Pozhichalur,0.0,12.99,80.14
+02-01-2027,Chengalpattu,Medavakkam,0.0,12.92,80.2
+02-01-2027,Chengalpattu,Perumbakkam,0.0,12.9,80.17
+02-01-2027,Chengalpattu,Mamallapuram TNDRRA ARG,0.0,12.62,80.19
+02-01-2027,Chengalpattu,Thirukazhukundram TNDRRA ARG,0.0,12.62,80.06
+02-01-2027,Chengalpattu,Manampathi,0.0,12.66,80.12
+02-01-2027,Chengalpattu,Paiyanur,0.0,12.64,80.17
+02-01-2027,Chengalpattu,Thiruporur TNDRRA ARG,0.0,12.72,80.19
+02-01-2027,Chengalpattu,Nellikupam,0.0,12.83,80.16
+02-01-2027,Chengalpattu,Lathur,0.0,12.46,80.01
+02-01-2027,Chengalpattu,Kelambakkam,0.0,12.8,80.23
+02-01-2027,Chennai,Z 01 Kathivakkam (W 02),0.0,13.22,80.32
+02-01-2027,Chennai,Z 01 Ennore (W 03),0.0,13.2,80.32
+02-01-2027,Chennai,Z 01 Wimco nagar (W 05),0.0,13.18,80.31
+02-01-2027,Chennai,Z 01 Thiruvottiyur (W 11),0.0,13.16,80.3
+02-01-2027,Chennai,Z 02 Manali New town (W 15),0.0,13.19,80.27
+02-01-2027,Chennai,Z 02 Manali (W 17),0.0,13.16,80.27
+02-01-2027,Chennai,Z 02 Manali (W 18),0.0,13.18,80.22
+02-01-2027,Chennai,Z 02 Manali (W 19),0.0,13.18,80.26
+02-01-2027,Chennai,Z 02 Manali (W 21),0.0,13.17,80.25
+02-01-2027,Chennai,Z 03 Puzhal (W 22),0.0,13.16,80.2
+02-01-2027,Chennai,Z 03 Madhavaram (W 30),0.0,13.15,80.23
+02-01-2027,Chennai,Z 04 Tondiarpet (W 42),0.0,13.12,80.29
+02-01-2027,Chennai,Z 04 Kasimedu (W 43),0.0,13.12,80.3
+02-01-2027,Chennai,Z 05 Basin bridge (W 53),0.0,13.1,80.27
+02-01-2027,Chennai,Z 05 Chennai Central (W 58),0.0,13.08,80.27
+02-01-2027,Chennai,Z 05 Parrys (W 60),0.0,13.09,80.29
+02-01-2027,Chennai,Z 06 Kolathur (W 65),0.0,13.12,80.21
+02-01-2027,Chennai,Z 06 Perambur (W 67),0.0,13.11,80.23
+02-01-2027,Chennai,Z 07 Ambattur (W 81),0.0,13.12,80.15
+02-01-2027,Chennai,Z 07 Korattur (W 84),0.0,13.11,80.18
+02-01-2027,Chennai,Z 07 Ayapakkam (W 85),0.0,13.11,80.15
+02-01-2027,Chennai,Z 07 Korattur (W 86),0.0,13.1,80.17
+02-01-2027,Chennai,Z 08 Anna Nagar West (W 95),0.0,13.1,80.2
+02-01-2027,Chennai,Z 08 Aminjikarai (W 102),0.0,13.08,80.23
+02-01-2027,Chennai,Z 09 Nungambakkam (W 110),0.0,13.05,80.24
+02-01-2027,Chennai,Z 09 Ice House (W 120),0.0,13.05,80.28
+02-01-2027,Chennai,Z 10 Saligramam (W 129),0.0,13.06,80.2
+02-01-2027,Chennai,Z 10 Vadapalani (W 134),0.0,13.05,80.22
+02-01-2027,Chennai,Z 10 Saidapet (W 139),0.0,13.03,80.21
+02-01-2027,Chennai,Z 11 Nerkundram (W 144),0.0,13.06,80.18
+02-01-2027,Chennai,Z 11 Maduravoyal (W 146),0.0,13.05,80.16
+02-01-2027,Chennai,Z 11 Valasaravakkam (W 148),0.0,13.05,80.18
+02-01-2027,Chennai,Z 11 Valasaravakkam (W 149),0.0,13.05,80.19
+02-01-2027,Chennai,Z 11 Valasaravakkam (W 152),0.0,13.04,80.17
+02-01-2027,Chennai,Z 12 Alandhur (PAL),0.0,13.01,80.2
+02-01-2027,Chennai,Z 12 Meenambakkam (PAL),0.0,12.99,80.18
+02-01-2027,Chennai,Z 12 Mugalivakkam (W 156),0.0,13.02,80.17
+02-01-2027,Chennai,Z 13 Raja Annamalai puram (W 173),0.0,13.02,80.26
+02-01-2027,Chennai,Z 13 Adyar ( W 175),0.0,13.01,80.25
+02-01-2027,Chennai,Z 13 Velachery (W 178),0.0,12.99,80.22
+02-01-2027,Chennai,Z 14 Madipakkam (W 169),0.0,12.97,80.19
+02-01-2027,Chennai,Z 14 Perungudi (W 184),0.0,12.97,80.24
+02-01-2027,Chennai,Z 14 Medavakkam Jn (W 188),0.0,12.92,80.19
+02-01-2027,Chennai,Z 14 Madipakkam (W 188),0.0,12.96,80.2
+02-01-2027,Chennai,Z 14 Pallikaranai (W 189),0.0,12.93,80.2
+02-01-2027,Chennai,Z 14 Narayanapuram Lake (W 190),0.0,12.95,80.2
+02-01-2027,Chennai,Z 14 Pallikaranai (W 190),0.0,12.93,80.2
+02-01-2027,Chennai,Z 14 Medavakkam (W 191),0.0,12.92,80.2
+02-01-2027,Chennai,Z 15 Neelankarai (W 192),0.0,12.95,80.26
+02-01-2027,Chennai,Z 15 Injambakkam (W 194),0.0,12.92,80.25
+02-01-2027,Chennai,Z 15 Kannagi Nagar (W 196),0.0,12.93,80.24
+02-01-2027,Chennai,Z 15 Okkiyam Thoraipakkam (W 195),0.0,12.93,80.23
+02-01-2027,Chennai,Z 15 Sholinganallur (W 197),0.0,12.9,80.23
+02-01-2027,Chennai,Z 15 Uthandi (W 200),0.0,12.87,80.24
+02-01-2027,Chennai,Z 02 Manali New town (W 18),0.0,13.19,80.27
+02-01-2027,Chennai,Thiruvottiyur TNDRRA ARG,0.0,13.16,80.3
+02-01-2027,Chennai,Sathangadu,0.0,13.15,80.3
+02-01-2027,Chennai,Edayanchavad,0.0,13.22,80.27
+02-01-2027,Chennai,Sadayankuppam,0.0,13.19,80.27
+02-01-2027,Chennai,Kadapakkam,0.0,13.19,80.26
+02-01-2027,Chennai,Kosapur,0.0,13.18,80.23
+02-01-2027,Chennai,Ariyalur,0.0,13.19,80.25
+02-01-2027,Chennai,Mathur TNDRRA ARG,0.0,13.17,80.25
+02-01-2027,Chennai,Balaji Nagar (Puzhal),0.0,13.17,80.22
+02-01-2027,Chennai,Puzhal TNDRRA ARG,0.0,13.16,80.2
+02-01-2027,Chennai,Kathirvedu,0.0,13.14,80.19
+02-01-2027,Chennai,Tondiarpat TNDRRA ARG,0.0,13.14,80.29
+02-01-2027,Chennai,Vepery,0.0,13.09,80.27
+02-01-2027,Chennai,Egmore,0.0,13.08,80.27
+02-01-2027,Chennai,Selaivoyal,0.0,13.12,80.23
+02-01-2027,Chennai,Pulianthope,0.0,13.1,80.27
+02-01-2027,Chennai,Korattur TNDRRA ARG,0.0,13.12,80.19
+02-01-2027,Chennai,Patravakkam,0.0,13.11,80.17
+02-01-2027,Chennai,Perumalpet,0.0,13.11,80.15
+02-01-2027,Chennai,Athipet,0.0,13.09,80.16
+02-01-2027,Chennai,Villivakkam,0.0,13.11,80.2
+02-01-2027,Chennai,ICF,0.0,13.1,80.2
+02-01-2027,Chennai,Ayanavaram TNDRRA ARG,0.0,13.1,80.24
+02-01-2027,Chennai,Nungambakkam TNDRRA ARG,0.0,13.07,80.24
+02-01-2027,Chennai,Thousand Lights,0.0,13.07,80.25
+02-01-2027,Chennai,Saligramam TNDRRA ARG,0.0,13.05,80.2
+02-01-2027,Chennai,Ramapuram,0.0,13.03,80.18
+02-01-2027,Chennai,Adambakkam,0.0,13.0,80.2
+02-01-2027,Chennai,Guindy (Sipcot),0.4,13.02,80.21
+02-01-2027,Chennai,Guindy (Park),0.0,13.0,80.24
+02-01-2027,Chennai,Thiruvanmiyur,0.0,12.98,80.25
+02-01-2027,Chennai,Pallikaranai TNDRRA ARG,0.0,12.92,80.21
+02-01-2027,Chennai,Okkiyam Thoraipakkam TNDRRA ARG,0.0,12.93,80.24
+02-01-2027,Chennai,Injambakkam TNDRRA ARG,0.4,12.92,80.25
+02-01-2027,Chennai,Uthandi TNDRRA ARG,0.0,12.87,80.25
+02-01-2027,Chennai,Z 01 Kargil Nagar (Div 7),0.0,13.17,80.29
+02-01-2027,Chennai,Z 03 Madhavaram [ZO],0.0,13.14,80.22
+02-01-2027,Chennai,Z 03 Madhavaram (Div 27),0.0,13.15,80.24
+02-01-2027,Chennai,Z 03 Madhavaram (Div 33),0.0,13.13,80.21
+02-01-2027,Chennai,Z 04 BB Road [LS] (Div 45),0.0,13.11,80.25
+02-01-2027,Chennai,Z 04 Erukanchery (Div 35),0.0,13.13,80.25
+02-01-2027,Chennai,Z 04 Mullai Nagar (Div 37),0.0,13.13,80.27
+02-01-2027,Chennai,Z 04 Coronation Nagar (Div 41),0.0,13.13,80.28
+02-01-2027,Chennai,Z 05 Pudupet (Div 63),0.0,13.07,80.26
+02-01-2027,Chennai,Z 05 Cemetery Road (Div 51),0.0,13.11,80.29
+02-01-2027,Coimbatore,Aliyar Dam,0.0,10.58,76.94
+02-01-2027,Coimbatore,Sethumadai,0.0,10.51,76.88
+02-01-2027,Coimbatore,Jallipatti,0.0,10.55,77.02
+02-01-2027,Coimbatore,Kottur,0.0,10.54,76.98
+02-01-2027,Coimbatore,Anaimalai,0.0,10.63,76.93
+02-01-2027,Coimbatore,Periyapodhu,0.0,10.61,76.88
+02-01-2027,Coimbatore,Kanjampalli,0.0,11.23,77.14
+02-01-2027,Coimbatore,Vadavalli,0.0,11.23,77.03
+02-01-2027,Coimbatore,Pillayapalayam,0.0,11.19,77.09
+02-01-2027,Coimbatore,Singanallur,0.0,11.0,77.03
+02-01-2027,Coimbatore,Periyanaickanpalayam,0.0,11.15,76.95
+02-01-2027,Coimbatore,Thudiyalur,0.0,11.08,76.94
+02-01-2027,Coimbatore,Chinnathadagam,0.0,11.08,76.86
+02-01-2027,Coimbatore,Velliyankadu,0.0,11.11,76.76
+02-01-2027,Coimbatore,Kothavadi,0.0,10.81,77.05
+02-01-2027,Coimbatore,Solanur,0.0,10.72,77.04
+02-01-2027,Coimbatore,Vadachittur,0.0,10.84,77.08
+02-01-2027,Coimbatore,Vellalore,0.0,10.97,77.03
+02-01-2027,Coimbatore,Madukkarai,0.0,10.9,76.96
+02-01-2027,Coimbatore,Othakalmandabam,0.0,10.87,77.0
+02-01-2027,Coimbatore,Myleripalayam,0.0,10.87,77.02
+02-01-2027,Coimbatore,Bellathi,0.0,11.26,77.0
+02-01-2027,Coimbatore,Chikkadasampalayam,0.0,11.31,76.95
+02-01-2027,Coimbatore,Karamadai,0.0,11.24,76.96
+02-01-2027,Coimbatore,Tholampalayam,0.0,11.18,76.83
+02-01-2027,Coimbatore,Erumburai,0.0,11.36,77.06
+02-01-2027,Coimbatore,Sirumugai,0.0,11.33,77.0
+02-01-2027,Coimbatore,Mooduthurai,0.0,11.35,77.12
+02-01-2027,Coimbatore,Poluvapatti,0.0,10.96,76.79
+02-01-2027,Coimbatore,Kuniyamuthur,0.0,10.96,76.95
+02-01-2027,Coimbatore,Thenkarai,0.0,10.95,76.84
+02-01-2027,Coimbatore,Thondamuthur,0.0,10.99,76.84
+02-01-2027,Coimbatore,Vellimalaipattinam,0.0,11.0,76.78
+02-01-2027,Coimbatore,Kolarpatty,0.0,10.63,77.11
+02-01-2027,Coimbatore,Sinjuvadi,0.0,10.6,77.13
+02-01-2027,Coimbatore,Negamam,0.0,10.74,77.1
+02-01-2027,Coimbatore,Pollachi ARG,0.0,10.66,77.0
+02-01-2027,Coimbatore,Ramapattinam,0.0,10.69,76.93
+02-01-2027,Coimbatore,Somanur,0.0,11.09,77.19
+02-01-2027,Coimbatore,Arasur,0.0,11.08,77.12
+02-01-2027,Coimbatore,Sellakarichal,0.0,10.95,77.17
+02-01-2027,Coimbatore,Bogampatti,0.0,10.9,77.12
+02-01-2027,Coimbatore,Varappatti,0.0,10.87,77.19
+02-01-2027,Coimbatore,Valparai Taluk Office ARG,0.0,10.32,76.95
+02-01-2027,Coimbatore,Lower Nirar Dam ARG,0.0,10.27,76.99
+02-01-2027,Coimbatore,Valparai VAO Office,0.0,10.33,76.96
+02-01-2027,Coimbatore,Sarcarsamakulam,0.0,11.14,77.03
+02-01-2027,Coimbatore,Thudiyalur,0.0,11.08,76.94
+02-01-2027,Coimbatore,Kinathukadavu,0.0,10.81,77.02
+02-01-2027,Coimbatore,Aachipatty,0.0,11.0,76.82
+02-01-2027,Coimbatore,Gomangalam,0.0,10.64,77.16
+02-01-2027,Cuddalore,Vadakrishnapuram,0.0,11.48,79.61
+02-01-2027,Cuddalore,Vayalamur,0.0,11.5,79.66
+02-01-2027,Cuddalore,Nanjalur,0.0,11.37,79.66
+02-01-2027,Cuddalore,Uthamachozhamangalam,0.0,11.41,79.75
+02-01-2027,Cuddalore,Cuddalore ARG,0.0,11.72,79.77
+02-01-2027,Cuddalore,Kayalpattu,0.0,11.59,79.76
+02-01-2027,Cuddalore,Kalaiyur,0.0,11.81,79.71
+02-01-2027,Cuddalore,Pathirikuppam,0.0,11.75,79.73
+02-01-2027,Cuddalore,M.Arasur,0.0,11.26,79.63
+02-01-2027,Cuddalore,Pazhanjanallur,0.0,11.28,79.51
+02-01-2027,Cuddalore,Therthanagiri,0.0,11.57,79.68
+02-01-2027,Cuddalore,Thiruvamur,0.0,11.77,79.48
+02-01-2027,Cuddalore,Perperiyankuppam,0.0,11.66,79.48
+02-01-2027,Cuddalore,Marungur,0.0,11.65,79.53
+02-01-2027,Cuddalore,Nellikuppam,0.0,11.78,79.67
+02-01-2027,Cuddalore,Aviyanur,0.0,11.85,79.47
+02-01-2027,Cuddalore,Poongunam,0.0,11.79,79.56
+02-01-2027,Cuddalore,Vadakailasam,0.0,11.76,79.55
+02-01-2027,Cuddalore,Melapalayur,0.0,11.47,79.38
+02-01-2027,Cuddalore,Sri Neduncheri,0.0,11.41,79.45
+02-01-2027,Cuddalore,Gunamangalam,0.0,11.43,79.38
+02-01-2027,Cuddalore,Thozhudur ARG,0.0,11.42,78.99
+02-01-2027,Cuddalore,Avatti,0.0,11.48,79.08
+02-01-2027,Cuddalore,Orangur,0.0,11.5,78.96
+02-01-2027,Cuddalore,Veppur,0.0,11.53,79.12
+02-01-2027,Cuddalore,A.Marur,0.0,11.62,79.09
+02-01-2027,Cuddalore,Dharmanallur,0.0,11.46,79.49
+02-01-2027,Cuddalore,Mangalampettai,0.0,11.64,79.28
+02-01-2027,Cuddalore,Pazhaiyapattinam,0.0,11.6,79.36
+02-01-2027,Cuddalore,Mandarakuppam,0.0,11.54,79.48
+02-01-2027,Cuddalore,Karuvepilankurichi,0.0,11.47,79.32
+02-01-2027,Cuddalore,Erumanur,0.0,11.55,79.29
+02-01-2027,Cuddalore,Keerapalayam,0.0,11.44,79.65
+02-01-2027,Cuddalore,Rasakuppam,0.0,11.56,79.58
+02-01-2027,Cuddalore,Thethampattu,0.0,11.39,79.43
+02-01-2027,Dharmapuri,Krishnapuram,0.0,12.21,78.25
+02-01-2027,Dharmapuri,Mampatti,0.0,12.17,78.54
+02-01-2027,Dharmapuri,Maruthipatti,0.0,12.15,78.44
+02-01-2027,Dharmapuri,Navalai,0.0,12.17,78.36
+02-01-2027,Dharmapuri,M.Vellampatti,0.0,12.16,78.43
+02-01-2027,Dharmapuri,Paraiyapatti,0.0,12.14,78.47
+02-01-2027,Dharmapuri,Theerthamalai,0.0,12.1,78.59
+02-01-2027,Dharmapuri,Sitlingi,0.0,11.99,78.67
+02-01-2027,Dharmapuri,Veppampatti,0.0,12.05,78.56
+02-01-2027,Dharmapuri,Bairnaikkanpatti,0.0,12.04,78.64
+02-01-2027,Dharmapuri,Periyapatti,0.0,12.1,78.71
+02-01-2027,Dharmapuri,Kambainallur,0.0,12.2,78.32
+02-01-2027,Dharmapuri,Karimangalam,0.0,12.3,78.2
+02-01-2027,Dharmapuri,Nariyanahalli,0.0,12.3,78.15
+02-01-2027,Dharmapuri,Baisuhalli,0.0,12.22,78.19
+02-01-2027,Dharmapuri,Indur,0.0,12.13,78.06
+02-01-2027,Dharmapuri,Pangunatham,0.0,12.12,78.01
+02-01-2027,Dharmapuri,Palayam,0.0,12.01,78.1
+02-01-2027,Dharmapuri,Thoppur,0.0,11.94,78.07
+02-01-2027,Dharmapuri,Marandhalli ARG,0.0,12.39,78.0
+02-01-2027,Dharmapuri,Namandahalli,0.0,12.46,77.97
+02-01-2027,Dharmapuri,Gummanur,0.0,12.45,78.02
+02-01-2027,Dharmapuri,Thirumalvadi,0.0,12.32,77.92
+02-01-2027,Dharmapuri,Pulikarai,0.0,12.21,78.12
+02-01-2027,Dharmapuri,Karukkanahalli,0.0,12.36,78.08
+02-01-2027,Dharmapuri,B.Mallapuram,0.0,11.98,78.25
+02-01-2027,Dharmapuri,Bairnatham,0.0,11.95,78.3
+02-01-2027,Dharmapuri,Kethureddipatti,0.0,12.02,78.3
+02-01-2027,Dharmapuri,Kadathur,0.0,12.09,78.29
+02-01-2027,Dharmapuri,Paparapatti,0.0,12.2,78.05
+02-01-2027,Dharmapuri,Pikkili,0.0,12.24,78.01
+02-01-2027,Dharmapuri,Suriyakadi,0.0,11.93,78.57
+02-01-2027,Dharmapuri,Vattuvanahalli,0.0,12.18,77.97
+02-01-2027,Dharmapuri,Thenkaraikottai,0.0,12.01,78.4
+02-01-2027,Dharmapuri,Pethathampatti,0.0,11.99,78.47
+02-01-2027,Dharmapuri,Citheri,0.0,11.89,78.51
+02-01-2027,Dharmapuri,Neruppur,0.0,11.96,77.76
+02-01-2027,Dharmapuri,Pennagaram,0.0,12.13,77.89
+02-01-2027,Dharmapuri,Senganur,0.0,12.1,77.9
+02-01-2027,Dharmapuri,Perumbalai,0.0,11.96,77.94
+02-01-2027,Dharmapuri,Kalappambadi,0.0,12.03,77.93
+02-01-2027,Dharmapuri,Sunchalnattham,0.0,12.01,77.8
+02-01-2027,Dharmapuri,Nagamarai,0.0,11.92,77.77
+02-01-2027,Dharmapuri,Velogoundanpala,0.0,12.13,78.16
+02-01-2027,Dharmapuri,Varnatheertham,0.0,12.06,78.48
+02-01-2027,Dharmapuri,Obilinayakanpatt,0.0,12.12,78.39
+02-01-2027,Dindigul,Athoor,0.0,10.29,77.85
+02-01-2027,Dindigul,Ayyampalayam,0.0,10.23,77.75
+02-01-2027,Dindigul,Ambathurai,0.0,10.27,77.92
+02-01-2027,Dindigul,Kasavanampatti,0.0,10.37,77.87
+02-01-2027,Dindigul,Agaram,0.0,10.42,77.92
+02-01-2027,Dindigul,Alakkuvarpatti,0.0,10.42,77.98
+02-01-2027,Dindigul,Sirumalai,0.0,10.24,78.0
+02-01-2027,Dindigul,Mullipadi,0.0,10.4,78.02
+02-01-2027,Dindigul,Kambiliyampatti,0.0,10.37,78.12
+02-01-2027,Dindigul,Koovanuthu,0.0,10.3,78.03
+02-01-2027,Dindigul,Shanarpatti,0.0,10.28,78.07
+02-01-2027,Dindigul,Kottanatham,0.0,10.75,78.09
+02-01-2027,Dindigul,Palayam,0.0,10.68,78.11
+02-01-2027,Dindigul,R.Puthukottai,0.0,10.61,78.05
+02-01-2027,Dindigul,Kodaikanal Kookal,0.0,10.3,77.41
+02-01-2027,Dindigul,Kodaikanal Poondi,0.0,10.19,77.33
+02-01-2027,Dindigul,Kodaikanal ARG,0.0,10.24,77.5
+02-01-2027,Dindigul,Kodaikanal Thandikudi,0.0,10.31,77.64
+02-01-2027,Dindigul,Kodaikanal Pachalur,0.0,10.37,77.67
+02-01-2027,Dindigul,Nadumandalam Puthupatty,0.0,10.29,78.27
+02-01-2027,Dindigul,Nadumandalam,0.0,10.26,78.25
+02-01-2027,Dindigul,Reddiyapatti,0.0,10.15,78.2
+02-01-2027,Dindigul,Pudur,0.0,10.1,78.18
+02-01-2027,Dindigul,Senthurai,0.0,10.39,78.25
+02-01-2027,Dindigul,Kodangipatti,0.0,10.37,78.25
+02-01-2027,Dindigul,Nariyuthu,0.0,10.18,77.88
+02-01-2027,Dindigul,Mattaparai,0.0,10.09,77.91
+02-01-2027,Dindigul,Ethilodu,0.0,10.11,77.87
+02-01-2027,Dindigul,Viruveedu,0.0,10.08,77.78
+02-01-2027,Dindigul,Odaipatty,0.0,10.58,77.78
+02-01-2027,Dindigul,I. Vadipatty,0.0,10.62,77.75
+02-01-2027,Dindigul,Paruthiyur,0.0,10.66,77.6
+02-01-2027,Dindigul,Appiyampatty,0.0,10.66,77.64
+02-01-2027,Dindigul,Kallimandayam,0.0,10.59,77.69
+02-01-2027,Dindigul,Virupatchi,0.0,10.47,77.7
+02-01-2027,Dindigul,Puliyurnatham,0.0,10.53,77.83
+02-01-2027,Dindigul,Kethayurambu,0.0,10.51,77.83
+02-01-2027,Dindigul,Idaiyakottaii,0.0,10.62,77.84
+02-01-2027,Dindigul,Ayakudi (Palani),0.0,10.45,77.56
+02-01-2027,Dindigul,Pushpathur,0.0,10.55,77.39
+02-01-2027,Dindigul,Neikarapatti,0.0,10.45,77.47
+02-01-2027,Dindigul,Balasamudram,0.0,10.42,77.49
+02-01-2027,Dindigul,Palar Porunthalar Dam,0.0,10.38,77.49
+02-01-2027,Dindigul,R.Vadipatti,0.0,10.45,77.43
+02-01-2027,Dindigul,Ayyalur,0.0,10.49,78.15
+02-01-2027,Dindigul,Eriyodu,0.0,10.51,78.07
+02-01-2027,Dindigul,Vadamadurai,0.0,10.44,78.1
+02-01-2027,Dindigul,Vedasandur ARG,0.0,10.53,77.96
+02-01-2027,Dindigul,Athoor,0.0,10.3,77.88
+02-01-2027,Dindigul,Silvarpatty,0.0,10.44,77.92
+02-01-2027,Dindigul,Shanarpatti,0.0,10.29,78.05
+02-01-2027,Dindigul,Samuthirapatti,0.0,10.21,78.29
+02-01-2027,Dindigul,Oddanchataram,0.0,10.48,77.73
+02-01-2027,Dindigul,Padiyur,0.0,10.42,78.03
+02-01-2027,Erode,Komarayanur,0.0,11.73,77.69
+02-01-2027,Erode,Illipili,0.0,11.65,77.68
+02-01-2027,Erode,Ammapettai,0.0,11.64,77.73
+02-01-2027,Erode,Sankarapalayam,0.0,11.63,77.58
+02-01-2027,Erode,Burgur,0.0,11.58,77.59
+02-01-2027,Erode,Thattakarai,0.0,11.84,77.53
+02-01-2027,Erode,Bhavani ARG,0.0,11.45,77.68
+02-01-2027,Erode,Kavundapadi,0.0,11.43,77.56
+02-01-2027,Erode,Olagadam,0.0,11.56,77.65
+02-01-2027,Erode,Suriyampalayam,0.0,11.4,77.69
+02-01-2027,Erode,Surampatti,0.0,11.34,77.7
+02-01-2027,Erode,Nasiyanur,0.0,11.34,77.64
+02-01-2027,Erode,Alukuli,0.0,11.45,77.36
+02-01-2027,Erode,Savundapur,0.0,11.49,77.48
+02-01-2027,Erode,Siruvalur,0.4,11.37,77.46
+02-01-2027,Erode,Punjai Thuraiyampalayam,0.0,11.51,77.36
+02-01-2027,Erode,Kilampadi,0.0,11.19,77.85
+02-01-2027,Erode,Sivagiri (Erode),0.0,11.13,77.81
+02-01-2027,Erode,Arachalur,0.0,11.16,77.7
+02-01-2027,Erode,Vadugapatti,0.0,11.15,77.74
+02-01-2027,Erode,Thalguni,0.0,11.38,77.41
+02-01-2027,Erode,Nambiyur ARG,0.0,11.35,77.33
+02-01-2027,Erode,Attavanaipidariyur,0.0,11.16,77.6
+02-01-2027,Erode,Thiruvachi,0.0,11.31,77.6
+02-01-2027,Erode,Karumandisellipalayam,0.0,11.28,77.59
+02-01-2027,Erode,Thingalur,0.0,11.32,77.49
+02-01-2027,Erode,Pungampadi,0.0,11.24,77.66
+02-01-2027,Erode,Senbagapudur,0.0,11.45,77.21
+02-01-2027,Erode,Iruddipalayam,0.0,11.66,77.28
+02-01-2027,Erode,Gundri,0.0,11.67,77.4
+02-01-2027,Erode,Punjaipuliyampatti,0.0,11.35,77.17
+02-01-2027,Erode,Kadambur,0.0,11.63,77.33
+02-01-2027,Erode,Puthupeerkadavu,0.0,11.52,77.12
+02-01-2027,Erode,Sikkarasampalayam,0.0,11.53,77.21
+02-01-2027,Erode,Malayadipudur,0.0,11.52,77.26
+02-01-2027,Erode,Panakahalli,0.0,11.67,76.89
+02-01-2027,Erode,Hasanoor,0.0,11.66,77.14
+02-01-2027,Erode,Arulavadi,0.0,11.77,76.92
+02-01-2027,Erode,Thiginarai,0.0,11.72,76.96
+02-01-2027,Erode,Talamalai 2,0.0,11.73,77.27
+02-01-2027,Erode,Aval Poondurai,0.0,11.23,77.7
+02-01-2027,Kallakurichi,Chinna Salem,0.0,11.63,78.87
+02-01-2027,Kallakurichi,Nainarpalayam,0.0,11.58,78.91
+02-01-2027,Kallakurichi,Pakkampadi,0.0,11.55,78.83
+02-01-2027,Kallakurichi,Manmalai,0.0,11.83,78.85
+02-01-2027,Kallakurichi,Mudiyanur,0.0,11.7,79.04
+02-01-2027,Kallakurichi,Varanjaram,0.0,11.65,79.08
+02-01-2027,Kallakurichi,Virugavur,0.0,11.69,79.04
+02-01-2027,Kallakurichi,Periyamambattu,0.0,11.74,79.08
+02-01-2027,Kallakurichi,Serapattu,0.0,11.98,78.78
+02-01-2027,Kallakurichi,Puthupalapattu,0.0,11.89,78.83
+02-01-2027,Kallakurichi,Mundiyur,0.0,11.74,78.74
+02-01-2027,Kallakurichi,Vellimalai,0.0,11.8,78.71
+02-01-2027,Kallakurichi,Vadasiruvallur,0.0,11.88,78.92
+02-01-2027,Kallakurichi,Tirupalapandhal,0.0,11.94,79.13
+02-01-2027,Kallakurichi,Tirukoilur,0.0,11.96,79.19
+02-01-2027,Kallakurichi,Elavanasur Kottai,0.0,11.71,79.19
+02-01-2027,Kallakurichi,Pallavadi,0.0,11.82,79.17
+02-01-2027,Kallakurichi,Eraiyur,0.0,11.79,79.19
+02-01-2027,Kallakurichi,M.Kunnathur,0.0,11.81,79.27
+02-01-2027,Kallakurichi,Kalamarudhur,0.0,11.77,79.31
+02-01-2027,Kallakurichi,Sendhanadu,0.0,11.72,79.42
+02-01-2027,Kallakurichi,Senjikupam,0.0,11.76,79.38
+02-01-2027,Kallakurichi,Jampadi,0.0,12.0,79.05
+02-01-2027,Kallakurichi,Manalurpet,0.0,12.0,79.09
+02-01-2027,Kallakurichi,Kottalam,0.4,11.81,78.99
+02-01-2027,Kallakurichi,Lakkinayakkanpatti,0.0,12.0,78.87
+02-01-2027,Kallakurichi,Ponparappi,0.0,12.0,78.95
+02-01-2027,Kallakurichi,Sangarapuram,0.0,11.88,78.91
+02-01-2027,Kancheepuram,Sityampakkam,0.0,12.88,79.77
+02-01-2027,Kancheepuram,Killar,0.0,12.87,79.57
+02-01-2027,Kancheepuram,Paranthur A,0.0,12.94,79.74
+02-01-2027,Kancheepuram,Sirukaveripakkam,0.0,12.86,79.68
+02-01-2027,Kancheepuram,Kottavakkam,0.0,12.95,79.72
+02-01-2027,Kancheepuram,Kolapakkam,0.0,13.01,80.15
+02-01-2027,Kancheepuram,Sriperumbuthur ARG,0.0,12.96,79.93
+02-01-2027,Kancheepuram,Thandalam,0.0,13.01,80.0
+02-01-2027,Kancheepuram,Somangalam,0.0,12.95,80.04
+02-01-2027,Kancheepuram,Maduramangalam,0.0,12.95,79.82
+02-01-2027,Kancheepuram,Mannur,0.0,13.02,79.96
+02-01-2027,Kancheepuram,Kunnavakkam,0.0,12.66,79.81
+02-01-2027,Kancheepuram,Tirupulivanam,0.0,12.66,79.76
+02-01-2027,Kancheepuram,Vedapalayam,0.0,12.61,79.73
+02-01-2027,Kancheepuram,Magaral,0.0,12.72,79.75
+02-01-2027,Kancheepuram,Theneri,0.4,12.85,79.85
+02-01-2027,Kancheepuram,Arumbuliyur,0.0,12.75,79.86
+02-01-2027,Kancheepuram,pennalur,0.0,12.97,79.96
+02-01-2027,Kancheepuram,Uthiramerur AWS,0.0,12.61,79.73
+02-01-2027,Kancheepuram,Walajabad AWS,0.0,12.79,79.82
+02-01-2027,Kanniyakumari,Kanniyakumari Arg,0.0,8.08,77.55
+02-01-2027,Kanniyakumari,Nagercoil ARG,0.0,8.18,77.42
+02-01-2027,Kanniyakumari,Dharmapuram,0.0,8.13,77.41
+02-01-2027,Kanniyakumari,Suchindram,0.0,8.16,77.46
+02-01-2027,Kanniyakumari,Kallukootam,0.0,8.19,77.29
+02-01-2027,Kanniyakumari,Colachel B,0.0,8.18,77.26
+02-01-2027,Kanniyakumari,Chunkankadai,0.0,8.2,77.38
+02-01-2027,Kanniyakumari,Chithirankodu,0.0,8.3,77.32
+02-01-2027,Kanniyakumari,Paloor,0.0,8.25,77.23
+02-01-2027,Kanniyakumari,Ezhudesam,0.0,8.27,77.15
+02-01-2027,Kanniyakumari,Sulore,0.0,8.34,77.38
+02-01-2027,Kanniyakumari,Ponmanai,0.0,8.35,77.33
+02-01-2027,Kanniyakumari,Thumbacode,0.0,8.39,77.3
+02-01-2027,Kanniyakumari,Cherukole,0.0,8.3,77.26
+02-01-2027,Kanniyakumari,Pechiparai ARG,0.0,8.41,77.39
+02-01-2027,Kanniyakumari,Kalikesam,0.0,8.41,77.39
+02-01-2027,Kanniyakumari,Keeriparai ARG,0.0,8.4,77.41
+02-01-2027,Kanniyakumari,Thadikarakonam,0.0,8.33,77.42
+02-01-2027,Kanniyakumari,Arumanai,0.0,8.38,77.25
+02-01-2027,Kanniyakumari,Mylar,0.0,8.48,77.29
+02-01-2027,Kanniyakumari,Chittar Dam 2 (Sivalogam) ARG,0.0,8.43,77.25
+02-01-2027,Kanniyakumari,Edaicode,0.0,8.4,77.19
+02-01-2027,Kanniyakumari,Mahendragiri,0.0,8.29,77.56
+02-01-2027,Kanniyakumari,Kurunthancode,0.0,8.18,77.34
+02-01-2027,Karur,T.Vengidapuram,0.0,10.85,77.85
+02-01-2027,Karur,Vadakarai,0.0,10.89,77.79
+02-01-2027,Karur,Inunganur,0.0,10.69,77.83
+02-01-2027,Karur,Santhapadi,0.0,10.76,77.82
+02-01-2027,Karur,Esanatham,0.0,10.7,78.0
+02-01-2027,Karur,D.Edayapatti West,0.0,10.59,78.19
+02-01-2027,Karur,Palaviduthi,0.0,10.65,78.24
+02-01-2027,Karur,Kalayappatti,0.0,10.77,78.19
+02-01-2027,Karur,Kosur,0.0,10.74,78.33
+02-01-2027,Karur,Baganatham,0.0,10.85,78.04
+02-01-2027,Karur,Velliyanai North,0.0,10.85,78.12
+02-01-2027,Karur,Jegathabi,0.0,10.84,78.16
+02-01-2027,Karur,Kallappalli,0.0,10.95,78.34
+02-01-2027,Karur,Renganathapuram South,0.0,10.92,78.19
+02-01-2027,Karur,Pothuravuthanpatti,0.0,10.84,78.33
+02-01-2027,Karur,Kulithalai,0.0,10.94,78.42
+02-01-2027,Karur,Nallur (Karur),0.0,10.82,78.46
+02-01-2027,Karur,Suriyanur,6.4,10.85,78.58
+02-01-2027,Karur,Thogaimalai ARG,0.0,10.73,78.41
+02-01-2027,Karur,Kalladai,0.0,10.74,78.48
+02-01-2027,Karur,Manmangalam,0.0,11.03,78.05
+02-01-2027,Karur,Thalapatti,0.0,10.89,78.03
+02-01-2027,Karur,Chinna Varapalayam,0.0,11.06,78.07
+02-01-2027,Karur,Munnur,0.0,10.99,77.91
+02-01-2027,Karur,Nedungur,0.0,10.95,77.94
+02-01-2027,Karur,Pugalur ARG,0.0,11.07,78.0
+02-01-2027,Karur,Thennilai South,0.0,10.95,77.84
+02-01-2027,Krishnagiri,Thoddamanju,0.0,12.36,77.72
+02-01-2027,Krishnagiri,Nattrampalayam,0.0,12.25,77.74
+02-01-2027,Krishnagiri,Biligundu,0.0,12.19,77.73
+02-01-2027,Krishnagiri,Kottaiyur,0.0,12.3,77.62
+02-01-2027,Krishnagiri,Ulibenda,0.0,12.39,77.64
+02-01-2027,Krishnagiri,Pasinayanapalli,0.0,12.47,78.37
+02-01-2027,Krishnagiri,Salinayanapalli,0.0,12.56,78.35
+02-01-2027,Krishnagiri,Varatanapalli,0.0,12.58,78.3
+02-01-2027,Krishnagiri,Orappam,0.0,12.54,78.28
+02-01-2027,Krishnagiri,Karandapalli,0.0,12.46,77.76
+02-01-2027,Krishnagiri,Manchi,0.0,12.43,77.8
+02-01-2027,Krishnagiri,Thadikkal,0.0,12.47,77.88
+02-01-2027,Krishnagiri,Bettamugilam,0.0,12.37,77.91
+02-01-2027,Krishnagiri,Thalikothanoor,0.0,12.57,77.69
+02-01-2027,Krishnagiri,Kakkadasam,0.0,12.56,77.72
+02-01-2027,Krishnagiri,Denkanikottai ARG,0.0,12.61,77.86
+02-01-2027,Krishnagiri,Rayakottai ARG,0.0,12.52,78.03
+02-01-2027,Krishnagiri,U.Kothapalli,0.0,12.55,77.94
+02-01-2027,Krishnagiri,Gummalapuram,0.0,12.66,77.67
+02-01-2027,Krishnagiri,Madhakondapalli,0.0,12.63,77.73
+02-01-2027,Krishnagiri,Thummanapalli,0.0,12.82,77.9
+02-01-2027,Krishnagiri,Nallur,0.0,12.79,77.83
+02-01-2027,Krishnagiri,Sevaganapalli,0.0,12.84,77.82
+02-01-2027,Krishnagiri,Hosur ARG,0.0,12.73,77.83
+02-01-2027,Krishnagiri,Gobanapalli,0.0,12.65,77.79
+02-01-2027,Krishnagiri,Sokadi,0.0,12.46,78.15
+02-01-2027,Krishnagiri,Alapatti,0.0,12.5,78.1
+02-01-2027,Krishnagiri,Naralpalli,0.0,12.62,78.25
+02-01-2027,Krishnagiri,Kuruburapalli,0.0,12.6,78.13
+02-01-2027,Krishnagiri,Kodipalli,0.0,12.63,78.19
+02-01-2027,Krishnagiri,Nerlagiri,0.0,12.75,78.13
+02-01-2027,Krishnagiri,Nachikuppam,0.0,12.72,78.16
+02-01-2027,Krishnagiri,Kaveripattinam ARG,0.0,12.31,78.31
+02-01-2027,Krishnagiri,Sonarhalli,0.0,12.37,78.44
+02-01-2027,Krishnagiri,Jambukuttapatti,0.0,12.33,78.36
+02-01-2027,Krishnagiri,Kendikampatti,0.0,12.36,78.39
+02-01-2027,Krishnagiri,Nerigam,0.0,12.81,78.04
+02-01-2027,Krishnagiri,Bedappalli,0.0,12.65,78.06
+02-01-2027,Krishnagiri,Addakurukki,0.0,12.69,77.95
+02-01-2027,Krishnagiri,Devasanapalli,0.0,12.62,77.95
+02-01-2027,Krishnagiri,Samanapalli,0.0,12.59,78.02
+02-01-2027,Krishnagiri,Panaimarathupatti,0.0,12.25,78.44
+02-01-2027,Krishnagiri,Singarapettai,0.0,12.26,78.62
+02-01-2027,Krishnagiri,Maganoorpatti,0.0,12.33,78.58
+02-01-2027,Krishnagiri,Modikuppam,0.0,12.46,78.29
+02-01-2027,Krishnagiri,Mathur,0.0,12.38,78.41
+02-01-2027,Krishnagiri,Shoolagiri AWS,0.0,12.66,78.02
+02-01-2027,Krishnagiri,Uthangarai AWS,0.0,12.26,78.53
+02-01-2027,Madurai,Kalligudi,0.0,9.69,77.97
+02-01-2027,Madurai,Sivarakottai,0.0,9.74,77.98
+02-01-2027,Madurai,Koodakovil,0.0,9.76,78.08
+02-01-2027,Madurai,Sathamangalam,0.0,9.92,78.15
+02-01-2027,Madurai,Kallandhiri,0.0,10.04,78.2
+02-01-2027,Madurai,Kunnathur,0.0,9.91,78.26
+02-01-2027,Madurai,Nagamalai Pudukottai,0.0,9.93,78.05
+02-01-2027,Madurai,Kottampatti,0.0,10.22,78.38
+02-01-2027,Madurai,Melavalavu,0.0,10.11,78.31
+02-01-2027,Madurai,Melur,0.0,10.03,78.33
+02-01-2027,Madurai,Thiruvathavur,0.0,9.96,78.32
+02-01-2027,Madurai,Vellalur,0.0,10.0,78.41
+02-01-2027,Madurai,Saptur,0.0,9.77,77.74
+02-01-2027,Madurai,Elumalai,0.0,9.88,77.69
+02-01-2027,Madurai,Mothagam,0.0,9.68,77.81
+02-01-2027,Madurai,Peraiyur,0.0,9.74,77.79
+02-01-2027,Madurai,T.Kallupatti,0.0,9.72,77.85
+02-01-2027,Madurai,Nilaiyur,0.0,9.86,78.06
+02-01-2027,Madurai,Valayankulam,0.0,9.81,78.1
+02-01-2027,Madurai,Checkanurani,0.0,9.94,77.97
+02-01-2027,Madurai,Pannikundu,0.0,9.85,77.9
+02-01-2027,Madurai,Thirumangalam,0.0,9.83,77.99
+02-01-2027,Madurai,Sinduupatti,0.0,9.9,77.86
+02-01-2027,Madurai,Usilampatti ARG,0.0,9.96,77.79
+02-01-2027,Madurai,Seemanuthu,0.0,9.98,77.79
+02-01-2027,Madurai,Katchaikatti,0.0,10.08,78.0
+02-01-2027,Madurai,Kulasekarankottai,0.0,10.07,77.98
+02-01-2027,Madurai,Palamedu,0.0,10.1,78.11
+02-01-2027,Madurai,Thanichiam,0.0,10.03,78.01
+02-01-2027,Madurai,Thenkarai,0.0,10.02,77.95
+02-01-2027,Madurai,Thirupparankundram,0.0,9.88,78.05
+02-01-2027,Madurai,Thathampatti,0.0,10.07,77.98
+02-01-2027,Mayiladuthurai,Manganallur,0.0,11.03,79.65
+02-01-2027,Mayiladuthurai,Palaiyur,0.0,10.99,79.56
+02-01-2027,Mayiladuthurai,Manalmedu ARG,0.0,11.2,79.6
+02-01-2027,Mayiladuthurai,Mayiladuthurai ARG,0.0,11.1,79.65
+02-01-2027,Mayiladuthurai,Mahendirapalli,0.0,11.36,79.79
+02-01-2027,Mayiladuthurai,Madhanam,0.0,11.3,79.76
+02-01-2027,Mayiladuthurai,Sirkali ARG,0.0,11.23,79.74
+02-01-2027,Mayiladuthurai,Thiruvengadu,0.0,11.18,79.81
+02-01-2027,Mayiladuthurai,Sembanarkoil,0.0,11.11,79.74
+02-01-2027,Mayiladuthurai,Tharangambadi ARG,0.0,11.03,79.84
+02-01-2027,Mayiladuthurai,Neduvasal ARG,0.0,11.04,79.76
+02-01-2027,Mayiladuthurai,Thirumailadi,0.0,11.33,79.72
+02-01-2027,Mayiladuthurai,Thipuernur,0.0,11.19,79.68
+02-01-2027,Nagapattinam,Thevur,0.0,10.73,79.73
+02-01-2027,Nagapattinam,Nagapattinam TNDRRA ARG,0.0,10.78,79.84
+02-01-2027,Nagapattinam,Therkupoigainallur,0.0,10.7,79.84
+02-01-2027,Nagapattinam,Thirukkannapuram,0.0,10.87,79.7
+02-01-2027,Nagapattinam,Thirumarugal,0.0,10.87,79.74
+02-01-2027,Nagapattinam,Valivalam,0.0,10.65,79.69
+02-01-2027,Nagapattinam,Mulakarai,0.0,10.47,79.68
+02-01-2027,Nagapattinam,Kariyapattinam,0.0,10.47,79.74
+02-01-2027,Nagapattinam,Thagattur,0.4,10.41,79.69
+02-01-2027,Nagapattinam,Naluvethapathi,0.0,10.5,79.85
+02-01-2027,Nagapattinam,Thopputhurai,0.0,10.39,79.85
+02-01-2027,Nagapattinam,Kodiyakkarai ARG,0.0,10.29,79.82
+02-01-2027,Nagapattinam,Kilvelur,0.0,10.77,79.75
+02-01-2027,Nagapattinam,Prinjimoolai,0.0,10.57,79.72
+02-01-2027,Namakkal,Kolli Hills Peraikkarinadu,0.0,11.4,78.31
+02-01-2027,Namakkal,Kolli Hills Vazhavanthinadu,0.0,11.31,78.35
+02-01-2027,Namakkal,Kolli Hills Ariyurnadu,0.0,11.26,78.38
+02-01-2027,Namakkal,Aanangur,0.0,11.39,77.83
+02-01-2027,Namakkal,Kumarapalayam,0.0,11.09,78.07
+02-01-2027,Namakkal,Valayapatti,0.0,11.12,78.23
+02-01-2027,Namakkal,Keerambur,0.0,11.2,78.09
+02-01-2027,Namakkal,Vasanthapuram,0.0,11.19,78.19
+02-01-2027,Namakkal,Kadhiranallur,0.0,11.39,78.2
+02-01-2027,Namakkal,Sellappampatti,0.0,11.31,78.17
+02-01-2027,Namakkal,Nallur,0.0,11.27,77.95
+02-01-2027,Namakkal,Paundamangalam,0.0,11.12,77.98
+02-01-2027,Namakkal,Pillur,0.0,11.2,78.02
+02-01-2027,Namakkal,Mangalapuram,0.0,11.57,78.38
+02-01-2027,Namakkal,Mullukurichi,0.4,11.45,78.4
+02-01-2027,Namakkal,Namagiiipettai,0.0,11.46,78.26
+02-01-2027,Namakkal,Rasipuram,0.0,11.46,78.19
+02-01-2027,Namakkal,Alanganatham,0.0,11.19,78.25
+02-01-2027,Namakkal,Erumapatti,0.0,11.16,78.29
+02-01-2027,Namakkal,Karavallicombai,0.0,11.33,78.32
+02-01-2027,Namakkal,Agaram,0.0,11.38,78.01
+02-01-2027,Namakkal,Mallasamudram,0.0,11.49,78.03
+02-01-2027,Namakkal,Koothampoondi,0.0,11.33,78.02
+02-01-2027,Namakkal,Molasi,0.0,11.26,77.86
+02-01-2027,Namakkal,Chithalandur,0.0,11.31,77.92
+02-01-2027,Namakkal,Tiruchengode,0.0,11.38,77.89
+02-01-2027,Namakkal,Nagarpalayam,0.0,11.42,78.08
+02-01-2027,Namakkal,Pallipalayam,0.0,11.44,77.69
+02-01-2027,Namakkal,Malayalapatty,0.0,11.46,78.4
+02-01-2027,Namakkal,Anaipalayam,0.0,11.43,78.16
+02-01-2027,Nilgiris,Yedapalli,0.0,11.38,76.81
+02-01-2027,Nilgiris,Ketti ARG,0.0,11.38,76.73
+02-01-2027,Nilgiris,Kolakombai,0.0,11.29,76.74
+02-01-2027,Nilgiris,Nellakotta,0.0,11.55,76.42
+02-01-2027,Nilgiris,Srimadurai,0.0,11.55,76.49
+02-01-2027,Nilgiris,Mudumalai,0.0,11.58,76.58
+02-01-2027,Nilgiris,Padanthorai,0.0,11.53,76.46
+02-01-2027,Nilgiris,Kengarai,0.0,11.41,76.93
+02-01-2027,Nilgiris,Denad,0.0,11.44,76.95
+02-01-2027,Nilgiris,Konavakorai,0.0,11.4,76.89
+02-01-2027,Nilgiris,Kallampalayam,0.0,11.52,77.0
+02-01-2027,Nilgiris,Thengumarahada,0.0,11.57,76.93
+02-01-2027,Nilgiris,Kodanad,0.0,11.49,76.9
+02-01-2027,Nilgiris,Ithalar,0.0,11.34,76.64
+02-01-2027,Nilgiris,Kilkundah,0.0,11.27,76.65
+02-01-2027,Nilgiris,Mudugula,0.0,11.34,76.69
+02-01-2027,Nilgiris,Erumad,0.0,11.57,76.26
+02-01-2027,Nilgiris,Barwood ARG,0.0,11.43,76.49
+02-01-2027,Nilgiris,Nadukani,0.0,11.44,76.41
+02-01-2027,Nilgiris,Masinagudi,0.0,11.58,76.65
+02-01-2027,Nilgiris,Thuneri,0.0,11.46,76.75
+02-01-2027,Nilgiris,Kuruthukuli North,0.0,11.4,76.64
+02-01-2027,Nilgiris,Anaikatty,0.0,11.55,76.76
+02-01-2027,Nilgiris,Sandynallah ARG,0.0,11.44,76.64
+02-01-2027,Nilgiris,Naduvattam Panchayat Office,0.0,11.48,76.54
+02-01-2027,Nilgiris,Naduvattam Post Office,0.0,11.48,76.54
+02-01-2027,Nilgiris,Kuruthukuli South,0.0,11.39,76.64
+02-01-2027,Perambalur,Ammapalayam,8.8,11.21,78.74
+02-01-2027,Perambalur,Kannapadi,0.0,11.1,78.73
+02-01-2027,Perambalur,Padalur,0.0,11.11,78.84
+02-01-2027,Perambalur,Kolakkanatham,0.0,11.12,78.95
+02-01-2027,Perambalur,Koothur,0.4,11.15,79.01
+02-01-2027,Perambalur,Asur,0.0,11.26,79.0
+02-01-2027,Perambalur,Maruvathur,0.0,11.22,78.96
+02-01-2027,Perambalur,Kaiperambalur,0.0,11.36,79.1
+02-01-2027,Perambalur,Olaipadi,0.0,11.32,79.06
+02-01-2027,Perambalur,Thungapuram,0.0,11.29,79.1
+02-01-2027,Perambalur,Keelakarai,0.0,11.29,78.83
+02-01-2027,Perambalur,Melapuliyur,0.0,11.27,78.77
+02-01-2027,Perambalur,Siruvachur,0.0,11.19,78.87
+02-01-2027,Perambalur,V.Kalathur,0.0,11.4,78.93
+02-01-2027,Perambalur,Poolambadi,0.0,11.41,78.71
+02-01-2027,Perambalur,Irur,0.0,11.13,78.84
+02-01-2027,Perambalur,Kunnam,0.0,11.24,79.02
+02-01-2027,Perambalur,Perambalur AWS,0.0,11.22,78.88
+02-01-2027,Pudukkottai,Alangudi ARG,0.0,10.36,78.98
+02-01-2027,Pudukkottai,Vennavalkudi,0.0,10.31,78.94
+02-01-2027,Pudukkottai,Aranthangi,0.0,10.17,79.0
+02-01-2027,Pudukkottai,Arasarkulam Melpathi,0.0,10.2,79.1
+02-01-2027,Pudukkottai,Kalakudi,0.0,10.15,79.11
+02-01-2027,Pudukkottai,Maramaddakki,0.0,10.29,79.01
+02-01-2027,Pudukkottai,Poovatrakkudi,0.0,10.24,79.04
+02-01-2027,Pudukkottai,Pirantani,0.0,10.1,79.07
+02-01-2027,Pudukkottai,Embal,0.0,10.02,78.96
+02-01-2027,Pudukkottai,Mimisal ARG,0.0,9.92,79.14
+02-01-2027,Pudukkottai,Ponbethi,0.0,9.97,79.02
+02-01-2027,Pudukkottai,Vilanoor,0.0,10.02,79.07
+02-01-2027,Pudukkottai,Kallakottai,0.0,10.52,79.11
+02-01-2027,Pudukkottai,Ariyanipatti,0.0,10.64,79.03
+02-01-2027,Pudukkottai,Illuppur,0.0,10.52,78.62
+02-01-2027,Pudukkottai,Irundirappatti,0.0,10.54,78.64
+02-01-2027,Pudukkottai,Perumanadu,0.0,10.38,78.74
+02-01-2027,Pudukkottai,Kudumiyanmalai ARG,0.0,10.41,78.67
+02-01-2027,Pudukkottai,Karambakudi,0.0,10.46,79.12
+02-01-2027,Pudukkottai,Malaiyur,0.0,10.43,79.02
+02-01-2027,Pudukkottai,Karuppattipatti,0.0,10.48,79.05
+02-01-2027,Pudukkottai,Keeranur ARG,0.0,10.57,78.79
+02-01-2027,Pudukkottai,Chettipatti,0.0,10.67,78.83
+02-01-2027,Pudukkottai,Narthamalai,0.0,10.51,78.76
+02-01-2027,Pudukkottai,Manamelkudi ARG,0.0,10.04,79.23
+02-01-2027,Pudukkottai,Perumaruthur,0.0,10.07,79.11
+02-01-2027,Pudukkottai,Kottaippattinam,0.0,9.98,79.2
+02-01-2027,Pudukkottai,Karaiyur,0.0,10.37,78.6
+02-01-2027,Pudukkottai,Pudukkottai ARG,0.0,10.38,78.82
+02-01-2027,Pudukkottai,Puthambur,0.0,10.47,78.85
+02-01-2027,Pudukkottai,Perungalur ARG,0.0,10.49,78.93
+02-01-2027,Pudukkottai,Agavayal,0.0,10.17,78.91
+02-01-2027,Pudukkottai,Kottur,0.0,10.32,78.72
+02-01-2027,Pudukkottai,Thirumayam ARG,0.0,10.24,78.74
+02-01-2027,Pudukkottai,Neerpalani,0.0,10.62,78.71
+02-01-2027,Pudukkottai,Viralimalai ARG,0.0,10.61,78.55
+02-01-2027,Pudukkottai,Boothakudi,0.0,10.65,78.57
+02-01-2027,Pudukkottai,Kovilur,0.0,10.57,79.01
+02-01-2027,Ramanathapuram,Appanur,0.0,9.26,78.48
+02-01-2027,Ramanathapuram,Keelakidram,0.0,9.2,78.6
+02-01-2027,Ramanathapuram,Sikkal,0.0,9.24,78.64
+02-01-2027,Ramanathapuram,S.Tharaikudi,0.0,9.16,78.38
+02-01-2027,Ramanathapuram,Kakudi,0.0,9.45,78.37
+02-01-2027,Ramanathapuram,Abiramam,0.0,9.45,78.44
+02-01-2027,Ramanathapuram,Ramasamypatti,0.0,9.39,78.26
+02-01-2027,Ramanathapuram,Mandalamanickam,0.0,9.46,78.34
+02-01-2027,Ramanathapuram,Kovilankulam,0.0,9.28,78.42
+02-01-2027,Ramanathapuram,Perunali,0.0,9.24,78.32
+02-01-2027,Ramanathapuram,Keelathuval,0.0,9.42,78.55
+02-01-2027,Ramanathapuram,Kanjirankudi,0.0,9.29,78.83
+02-01-2027,Ramanathapuram,Nalaiurkkai,0.0,9.3,78.7
+02-01-2027,Ramanathapuram,Kakkor,1.2,9.35,78.57
+02-01-2027,Ramanathapuram,Melakudmaloor,0.0,9.48,78.47
+02-01-2027,Ramanathapuram,Theiru Veli,0.0,9.32,78.62
+02-01-2027,Ramanathapuram,Kodikulam,0.0,9.36,78.7
+02-01-2027,Ramanathapuram,Kiliyur,0.0,9.48,78.77
+02-01-2027,Ramanathapuram,Manjur,0.0,9.46,78.65
+02-01-2027,Ramanathapuram,Karadarthakudi,0.0,9.56,78.74
+02-01-2027,Ramanathapuram,Urappuli,0.0,9.49,78.66
+02-01-2027,Ramanathapuram,Parthibanur,0.0,9.61,78.45
+02-01-2027,Ramanathapuram,Pamban ARG,0.0,9.28,79.23
+02-01-2027,Ramanathapuram,Anandur,0.0,9.74,78.77
+02-01-2027,Ramanathapuram,Sanaveli,0.0,9.68,78.87
+02-01-2027,Ramanathapuram,Chitturvadi,0.0,9.65,78.92
+02-01-2027,Ramanathapuram,Devipattinam,0.0,9.48,78.89
+02-01-2027,Ramanathapuram,Enmanam Kondan,0.0,9.31,79.01
+02-01-2027,Ramanathapuram,Therpogi,0.0,9.39,78.93
+02-01-2027,Ramanathapuram,Perunkulam,0.0,9.34,78.95
+02-01-2027,Ramanathapuram,Landhai,0.0,9.37,78.77
+02-01-2027,Ramanathapuram,Mangalakudi,0.0,9.86,78.97
+02-01-2027,Ramanathapuram,Pullur,0.0,9.84,79.03
+02-01-2027,Ramanathapuram,Karugalakudi,0.0,9.77,78.99
+02-01-2027,Ramanathapuram,Sekkanthidal,0.0,9.74,78.96
+02-01-2027,Ramanathapuram,Kadaladi,0.0,9.23,78.5
+02-01-2027,Ramanathapuram,Bogalur,0.0,9.4,78.71
+02-01-2027,Ramanathapuram,Vaniyavalam,0.0,9.55,78.69
+02-01-2027,Ramanathapuram,Mandapam AWS,0.0,9.28,79.14
+02-01-2027,Ramanathapuram,Kadambakkudi,0.4,9.78,78.92
+02-01-2027,Ranipet,Kavanoor,0.0,13.11,79.69
+02-01-2027,Ranipet,Thakkolam TNDRRA ARG,0.0,13.02,79.73
+02-01-2027,Ranipet,Attupakkam,0.0,12.99,79.66
+02-01-2027,Ranipet,Paranji,0.0,13.1,79.53
+02-01-2027,Ranipet,Arcot,0.0,12.9,79.34
+02-01-2027,Ranipet,Mecheri,0.0,12.88,79.37
+02-01-2027,Ranipet,Pattanam,0.0,12.81,79.23
+02-01-2027,Ranipet,Kalavai ARG,0.0,12.75,79.41
+02-01-2027,Ranipet,Kaveripakkam,0.0,12.9,79.46
+02-01-2027,Ranipet,Nedumpuli,0.0,12.93,79.57
+02-01-2027,Ranipet,Kodaikkal,0.0,13.07,79.41
+02-01-2027,Ranipet,Velam,0.0,12.99,79.37
+02-01-2027,Ranipet,Ranipet ARG,0.0,12.94,79.32
+02-01-2027,Ranipet,Arunkundram,0.0,12.88,79.26
+02-01-2027,Ranipet,Walajah TNDRRA ARG,0.0,12.93,79.36
+02-01-2027,Ranipet,Pudupadi,0.0,12.86,79.37
+02-01-2027,Ranipet,Kavanur,0.0,12.84,79.27
+02-01-2027,Ranipet,Kaveripakkam Lake,0.0,12.95,79.46
+02-01-2027,Ranipet,Nemili TNDRRA AWS,0.0,12.99,79.62
+02-01-2027,Salem,Maligaikarai,0.0,11.57,78.5
+02-01-2027,Salem,Thandavarayapuram,0.0,11.59,78.56
+02-01-2027,Salem,Edappadi ARG,0.0,11.58,77.85
+02-01-2027,Salem,Konganapuram,0.0,11.57,77.9
+02-01-2027,Salem,Pappampadi,0.0,11.64,77.94
+02-01-2027,Salem,Chittoor (Salem),0.0,11.64,77.82
+02-01-2027,Salem,Pallakkadu,0.0,11.53,78.65
+02-01-2027,Salem,Belur,0.0,11.42,78.57
+02-01-2027,Salem,Veppilai,0.0,11.96,78.15
+02-01-2027,Salem,Gundukkal,0.0,11.91,78.13
+02-01-2027,Salem,Ponnampalayam,0.0,11.95,78.21
+02-01-2027,Salem,Konakapadi,0.0,11.89,78.04
+02-01-2027,Salem,Poosaripatti,0.0,11.84,78.07
+02-01-2027,Salem,Kaveripuram,0.0,11.91,77.71
+02-01-2027,Salem,Alamarathupatti,0.0,11.84,77.75
+02-01-2027,Salem,Lakkampatti,0.0,11.84,77.66
+02-01-2027,Salem,Nangavalli,0.0,11.75,77.88
+02-01-2027,Salem,Vanavasi,0.0,11.73,77.87
+02-01-2027,Salem,Pottaneri,0.0,11.82,77.89
+02-01-2027,Salem,Karupur,0.0,11.71,78.09
+02-01-2027,Salem,K.R. Thoppur,0.0,11.68,78.01
+02-01-2027,Salem,Karumandurai,0.0,11.82,78.63
+02-01-2027,Salem,Kunnur,0.0,11.72,78.62
+02-01-2027,Salem,Erramasamuthiram,0.0,11.65,78.52
+02-01-2027,Salem,Edaiyappatty,0.0,11.75,78.49
+02-01-2027,Salem,Panamarathupatti,0.0,11.56,78.16
+02-01-2027,Salem,Kamalapatti,0.0,11.59,78.28
+02-01-2027,Salem,Udayapatty,0.0,11.67,78.21
+02-01-2027,Salem,Valasaiyur,0.0,11.7,78.25
+02-01-2027,Salem,Selliyampalayam,0.0,11.56,78.01
+02-01-2027,Salem,Vadugappatty,0.0,11.48,77.92
+02-01-2027,Salem,Katheri,0.0,11.46,77.73
+02-01-2027,Salem,Koneripatti,0.0,11.52,77.74
+02-01-2027,Salem,Veerapandi,0.0,11.59,78.08
+02-01-2027,Salem,Alagapuram,0.0,11.67,78.12
+02-01-2027,Salem,Majaragollappatti,0.0,11.67,78.06
+02-01-2027,Salem,Deviyakurichi,0.0,11.58,78.74
+02-01-2027,Salem,Siruvachur,0.0,11.64,78.75
+02-01-2027,Salem,Belur,0.0,11.7,78.41
+02-01-2027,Salem,Kottimadava,0.0,11.82,78.42
+02-01-2027,Salem,Karipatti,0.0,11.67,78.28
+02-01-2027,Salem,Singipuram,0.0,11.63,78.41
+02-01-2027,Salem,Yercaud Kombuthukki,0.0,11.85,78.3
+02-01-2027,Salem,Yercaud Manjakuttai,0.0,11.82,78.24
+02-01-2027,Salem,Yercaud Gundur,0.0,11.75,78.2
+02-01-2027,Salem,Yarikadandipatti,0.0,11.6,77.9
+02-01-2027,Salem,Mecheri,0.0,11.83,77.94
+02-01-2027,Salem,Omalur AWS,0.0,11.74,78.04
+02-01-2027,Salem,Desavilakku,0.0,11.65,77.97
+02-01-2027,Salem,Kandanpalayam,0.0,11.57,77.97
+02-01-2027,Salem,Sankari,0.0,11.48,77.87
+02-01-2027,Salem,Kadathur Agraha,0.0,11.58,78.04
+02-01-2027,Salem,Sarkar Valapady,0.4,11.66,78.4
+02-01-2027,Sivagangai,Devakottai,0.0,9.97,78.8
+02-01-2027,Sivagangai,Thitakottai,0.0,9.85,78.86
+02-01-2027,Sivagangai,Selugai,0.0,9.76,78.88
+02-01-2027,Sivagangai,Marani,0.0,9.85,78.74
+02-01-2027,Sivagangai,Salaigramam,0.0,9.61,78.71
+02-01-2027,Sivagangai,Sooranam,0.0,9.69,78.72
+02-01-2027,Sivagangai,Satharasankottai,0.0,9.76,78.53
+02-01-2027,Sivagangai,Kollangudi,0.0,9.86,78.6
+02-01-2027,Sivagangai,Nattarasankottai,0.0,9.87,78.55
+02-01-2027,Sivagangai,Silukkapatti,0.0,9.78,78.69
+02-01-2027,Sivagangai,Kallal,0.0,9.99,78.66
+02-01-2027,Sivagangai,Aranmanai Siruvayal,0.0,9.96,78.66
+02-01-2027,Sivagangai,Amaravathi Pudur,0.0,10.02,78.77
+02-01-2027,Sivagangai,Pallathur,0.0,10.15,78.8
+02-01-2027,Sivagangai,Sakkottai,0.0,10.1,78.85
+02-01-2027,Sivagangai,Vediyarenthal,0.0,9.64,78.48
+02-01-2027,Sivagangai,Muthanendal,0.0,9.75,78.39
+02-01-2027,Sivagangai,Manamadurai,0.0,9.71,78.46
+02-01-2027,Sivagangai,Vaiyapuripatti,0.0,10.21,78.46
+02-01-2027,Sivagangai,A.Melaiyur,0.0,10.11,78.49
+02-01-2027,Sivagangai,Erumaipatti,0.0,10.07,78.49
+02-01-2027,Sivagangai,Muraiyur,0.0,10.15,78.5
+02-01-2027,Sivagangai,Ulagampatti,0.0,10.33,78.5
+02-01-2027,Sivagangai,Okkur,0.0,9.94,78.52
+02-01-2027,Sivagangai,Thamarakki,0.0,9.92,78.38
+02-01-2027,Sivagangai,Melachalur,0.0,9.93,78.46
+02-01-2027,Sivagangai,Kadaneri,0.0,9.96,78.57
+02-01-2027,Sivagangai,Mudikandam,0.0,9.88,78.39
+02-01-2027,Sivagangai,Konthagai,0.0,9.84,78.18
+02-01-2027,Sivagangai,Thiruppuvanam,0.0,9.82,78.27
+02-01-2027,Sivagangai,Ilayathangudi,0.0,10.2,78.65
+02-01-2027,Sivagangai,Nachiyapuram,0.0,10.08,78.67
+02-01-2027,Sivagangai,Nerkuppai,0.0,10.22,78.54
+02-01-2027,Sivagangai,Thirukostiyur,0.0,10.06,78.56
+02-01-2027,Sivagangai,Thiruppathur,0.0,10.11,78.6
+02-01-2027,Sivagangai,Kalaiyarkovil,0.0,9.85,78.63
+02-01-2027,Sivagangai,Thiruppuvanam AWS,0.0,9.82,78.27
+02-01-2027,Tenkasi,Maranthai,0.0,8.82,77.57
+02-01-2027,Tenkasi,Nallur,0.0,8.86,77.52
+02-01-2027,Tenkasi,Nettur,0.0,8.91,77.54
+02-01-2027,Tenkasi,Vennilingapuram,0.0,8.94,77.57
+02-01-2027,Tenkasi,Kuthapanjan,0.0,8.83,77.47
+02-01-2027,Tenkasi,Kallampuli,0.0,9.04,77.41
+02-01-2027,Tenkasi,Periyasamypuram,0.0,9.11,77.42
+02-01-2027,Tenkasi,Chockampatti,0.0,9.13,77.36
+02-01-2027,Tenkasi,Kadayanallur,0.0,9.07,77.35
+02-01-2027,Tenkasi,Puliyangudi,0.0,9.17,77.4
+02-01-2027,Tenkasi,Karivalamvanthanallur,0.0,9.27,77.55
+02-01-2027,Tenkasi,Sankarankovil ARG,0.0,9.18,77.55
+02-01-2027,Tenkasi,Kalappakulam,0.0,9.1,77.49
+02-01-2027,Tenkasi,Shencotttai ARG,0.0,8.97,77.25
+02-01-2027,Tenkasi,Kadaloor,0.0,9.28,77.46
+02-01-2027,Tenkasi,Nelkattum Seval,0.0,9.24,77.46
+02-01-2027,Tenkasi,Pothigai Solai,0.0,9.28,77.37
+02-01-2027,Tenkasi,Naranapuram,0.0,9.27,77.4
+02-01-2027,Tenkasi,Pathanpillai Kudiyrippu,0.0,8.79,77.31
+02-01-2027,Tenkasi,Sivasailam,0.0,8.78,77.35
+02-01-2027,Tenkasi,Alwarkurichi,0.0,8.79,77.38
+02-01-2027,Tenkasi,Govindaperi,0.0,8.82,77.34
+02-01-2027,Tenkasi,Avudaiyanur,0.8,8.87,77.39
+02-01-2027,Tenkasi,Kutralam,0.0,8.93,77.27
+02-01-2027,Tenkasi,Azagapuri,0.0,9.22,77.62
+02-01-2027,Tenkasi,Pazhankottai,0.0,9.13,77.69
+02-01-2027,Tenkasi,Tiruvengadam,0.0,9.27,77.67
+02-01-2027,Tenkasi,Vellakulam,0.0,9.24,77.67
+02-01-2027,Tenkasi,Navaneethakrishnapuram,0.0,9.01,77.51
+02-01-2027,Tenkasi,Veerakeralampudhur,0.0,8.93,77.45
+02-01-2027,Tenkasi,Alangulam,0.0,8.87,77.49
+02-01-2027,Tenkasi,Kilakadayam,0.0,8.84,77.37
+02-01-2027,Tenkasi,Tenkasi ARG,0.0,8.97,77.3
+02-01-2027,Thanjavur,Agarapettai,0.0,10.85,78.91
+02-01-2027,Thanjavur,Veeramarasampettai,0.0,10.76,78.96
+02-01-2027,Thanjavur,Perumandi,0.0,10.98,79.38
+02-01-2027,Thanjavur,Nachiyarkovil,0.0,10.92,79.45
+02-01-2027,Thanjavur,Echankottai,0.0,10.65,79.17
+02-01-2027,Thanjavur,Palanputhur,0.0,10.61,79.27
+02-01-2027,Thanjavur,Pinnaiyur,0.0,10.58,79.23
+02-01-2027,Thanjavur,Pachur,0.0,10.62,79.15
+02-01-2027,Thanjavur,Thirumangalakkottai Malaiyur,0.0,10.59,79.32
+02-01-2027,Thanjavur,Kabisthalam,0.0,10.94,79.25
+02-01-2027,Thanjavur,Melattur,0.0,10.86,79.24
+02-01-2027,Thanjavur,Saliyamangalam,0.0,10.78,79.27
+02-01-2027,Thanjavur,Uthayamudaiyan,0.0,10.32,79.31
+02-01-2027,Thanjavur,Keelakurichi,0.0,10.54,79.42
+02-01-2027,Thanjavur,Athambai,0.0,10.45,79.26
+02-01-2027,Thanjavur,Adirampattinam TNDRRA ARG,0.0,10.34,79.39
+02-01-2027,Thanjavur,Ottankaduukkadai,0.0,10.35,79.25
+02-01-2027,Thanjavur,Thuvarankurichi,0.0,10.4,79.38
+02-01-2027,Thanjavur,Periyanayagipuram,0.0,10.33,79.14
+02-01-2027,Thanjavur,Nattanikkottai,0.0,10.29,79.21
+02-01-2027,Thanjavur,Perumagalur,0.0,10.2,79.2
+02-01-2027,Thanjavur,Mathur,0.0,10.88,79.16
+02-01-2027,Thanjavur,Neelagiri,0.0,10.76,79.1
+02-01-2027,Thanjavur,Vallam ARG,0.0,10.72,79.06
+02-01-2027,Thanjavur,Kandiyur,0.0,10.86,79.11
+02-01-2027,Thanjavur,Maruthuvakudi,0.0,11.02,79.49
+02-01-2027,Thanjavur,Mullukudi,0.0,11.09,79.53
+02-01-2027,Thanjavur,Veppathur,0.0,11.01,79.43
+02-01-2027,Thanjavur,Vettikadu,0.0,10.57,79.2
+02-01-2027,Thanjavur,Krishnapuram,0.0,10.36,79.18
+02-01-2027,Thanjavur,Kuruvikarambai,0.0,10.29,79.25
+02-01-2027,Theni,Thimmarasanayakkanur,0.0,10.0,77.68
+02-01-2027,Theni,Gandamanur,0.0,9.92,77.52
+02-01-2027,Theni,Mayiladumparai,0.4,9.74,77.52
+02-01-2027,Theni,Kadamalaikundu,0.0,9.81,77.5
+02-01-2027,Theni,Kumananthoulu,0.0,9.76,77.48
+02-01-2027,Theni,Varusanadu,0.0,9.73,77.52
+02-01-2027,Theni,Balakombai,0.0,9.9,77.62
+02-01-2027,Theni,Bodimettu Hills,0.0,10.02,77.26
+02-01-2027,Theni,Bodinayakkanur,0.0,10.0,77.35
+02-01-2027,Theni,Uppukottai,0.0,9.96,77.41
+02-01-2027,Theni,Meenatchipuram,0.0,9.99,77.37
+02-01-2027,Theni,Endapulli Pudhupatti,0.0,10.13,77.58
+02-01-2027,Theni,Genguvarpatti,0.0,10.17,77.69
+02-01-2027,Theni,Dewathanpatti,0.0,10.15,77.64
+02-01-2027,Theni,Lakshmipuram,0.0,10.07,77.51
+02-01-2027,Theni,Theni,0.0,10.02,77.48
+02-01-2027,Theni,Aranmanai Pudhur,0.0,10.0,77.49
+02-01-2027,Theni,Chinnaovalapuram,0.0,9.79,77.38
+02-01-2027,Theni,Cumbum ARG,0.0,9.73,77.28
+02-01-2027,Theni,Manalar Dam,0.0,9.64,77.35
+02-01-2027,Theni,Surulipatti,0.0,9.71,77.3
+02-01-2027,Theni,Markaiyankottai,0.0,9.85,77.36
+02-01-2027,Theni,Pannaipuram,0.0,9.87,77.28
+02-01-2027,Theni,Thevaram,0.0,9.89,77.28
+02-01-2027,Theni,Mela Gudalur,0.0,9.63,77.2
+02-01-2027,Theni,Suruliyar Hydroelectric Power Plant,0.0,9.63,77.27
+02-01-2027,Theni,Uthamapalayam ARG,0.0,9.81,77.33
+02-01-2027,Theni,Vadaveeranaickenpatty,0.0,10.01,77.5
+02-01-2027,Thiruchirappalli,Malvoy,0.0,11.05,78.96
+02-01-2027,Thiruchirappalli,Komakudi,0.0,10.9,78.88
+02-01-2027,Thiruchirappalli,Adikudi,0.0,10.87,78.86
+02-01-2027,Thiruchirappalli,Peruvalapur,0.0,11.01,78.87
+02-01-2027,Thiruchirappalli,Pullambadi,0.0,10.95,78.91
+02-01-2027,Thiruchirappalli,Samuthiram,0.0,10.65,78.49
+02-01-2027,Thiruchirappalli,Kottapatti,0.0,10.66,78.41
+02-01-2027,Thiruchirappalli,Vaiyampatti,0.0,10.55,78.29
+02-01-2027,Thiruchirappalli,Thangammapatty,0.0,10.5,78.18
+02-01-2027,Thiruchirappalli,Aniyapur,0.0,10.67,78.33
+02-01-2027,Thiruchirappalli,Ayanporuvai,0.0,10.41,78.48
+02-01-2027,Thiruchirappalli,Thuvarankurichi,0.0,10.38,78.39
+02-01-2027,Thiruchirappalli,Thethur,0.0,10.32,78.36
+02-01-2027,Thiruchirappalli,Kannuthu,0.0,10.47,78.27
+02-01-2027,Thiruchirappalli,Ikkaraikosikurichi,0.0,10.36,78.31
+02-01-2027,Thiruchirappalli,Edumalai,0.0,11.05,78.73
+02-01-2027,Thiruchirappalli,Irungalur,0.0,10.94,78.76
+02-01-2027,Thiruchirappalli,Thirupainjeeli,0.0,10.94,78.64
+02-01-2027,Thiruchirappalli,Amur,0.0,10.91,78.55
+02-01-2027,Thiruchirappalli,Musiri,0.0,10.95,78.45
+02-01-2027,Thiruchirappalli,Pulivalam,0.0,11.01,78.64
+02-01-2027,Thiruchirappalli,Thumbalam,0.0,11.03,78.43
+02-01-2027,Thiruchirappalli,Anjalam,0.0,11.08,78.4
+02-01-2027,Thiruchirappalli,Thathaiyangarpet ARG,0.0,11.12,78.45
+02-01-2027,Thiruchirappalli,Ayilapettai,0.0,10.84,78.58
+02-01-2027,Thiruchirappalli,Thayanur,0.0,10.79,78.58
+02-01-2027,Thiruchirappalli,Mattapparai Patti,0.0,10.73,78.63
+02-01-2027,Thiruchirappalli,Woraiyur,0.0,10.83,78.66
+02-01-2027,Thiruchirappalli,Elupatti,0.0,11.05,78.27
+02-01-2027,Thiruchirappalli,Unniyur,0.0,11.0,78.18
+02-01-2027,Thiruchirappalli,Navalpattu,0.0,10.73,78.76
+02-01-2027,Thiruchirappalli,Sooriyur,0.0,10.66,78.79
+02-01-2027,Thiruchirappalli,Theneripatti,0.0,10.71,78.84
+02-01-2027,Thiruchirappalli,Thirunedunkulam,0.0,10.77,78.85
+02-01-2027,Thiruchirappalli,Vengur,0.0,10.82,78.77
+02-01-2027,Thiruchirappalli,Erakudi,0.0,11.19,78.51
+02-01-2027,Thiruchirappalli,Koneripatti,0.0,11.18,78.45
+02-01-2027,Thiruchirappalli,Naduvalur,0.0,11.1,78.65
+02-01-2027,Thiruchirappalli,Sengatupatti,0.0,11.2,78.65
+02-01-2027,Thiruchirappalli,Govindapuram,0.0,11.17,78.6
+02-01-2027,Thiruvarur,Koothanallur,0.0,10.72,79.52
+02-01-2027,Thiruvarur,Kamalapuram,0.0,10.74,79.58
+02-01-2027,Thiruvarur,Vadapathimangalam,0.0,10.7,79.58
+02-01-2027,Thiruvarur,Sellur,0.0,10.81,79.47
+02-01-2027,Thiruvarur,Mazhavarayanallur,0.0,10.65,79.51
+02-01-2027,Thiruvarur,Mannudi,0.0,10.67,79.45
+02-01-2027,Thiruvarur,Thalayamangalam,0.0,10.59,79.48
+02-01-2027,Thiruvarur,Manargudi ARG,0.0,10.54,79.55
+02-01-2027,Thiruvarur,Kandithampettai,0.0,10.6,79.43
+02-01-2027,Thiruvarur,Udayamarthandapuram,0.0,10.44,79.56
+02-01-2027,Thiruvarur,Therku Kadu,0.4,10.42,79.6
+02-01-2027,Thiruvarur,Muthupettai ARG,0.4,10.4,79.5
+02-01-2027,Thiruvarur,Kollapuram,0.0,10.95,79.71
+02-01-2027,Thiruvarur,Peralam,0.0,10.96,79.66
+02-01-2027,Thiruvarur,Arichapuram,0.0,10.71,79.47
+02-01-2027,Thiruvarur,Thaplampuliyur,0.0,10.74,79.66
+02-01-2027,Thiruvarur,Manakkal,0.0,10.82,79.57
+02-01-2027,Thiruvarur,Alathampadi,0.0,10.61,79.66
+02-01-2027,Thiruvarur,Edaiyur,0.0,10.47,79.59
+02-01-2027,Thiruvarur,Alangudi (Thiruvarur),0.0,10.83,79.4
+02-01-2027,Thiruvarur,Aavoor,0.0,10.9,79.33
+02-01-2027,Thiruvarur,Melathichamangalam,0.0,10.81,79.48
+02-01-2027,Thiruvarur,Muddikondan,0.0,10.89,79.64
+02-01-2027,Thiruvarur,Abivirutheeswaram,0.0,10.79,79.48
+02-01-2027,Thiruvarur,Tiruvarur,0.0,10.77,79.63
+02-01-2027,Thiruvarur,Thiruthuraipoondi AWS,0.0,10.54,79.63
+02-01-2027,Thoothukudi,Themangulam,0.0,8.59,77.96
+02-01-2027,Thoothukudi,Eral,0.0,8.63,78.02
+02-01-2027,Thoothukudi,Cholapuram,0.0,9.05,78.03
+02-01-2027,Thoothukudi,Kadalaiyur,0.0,9.2,77.94
+02-01-2027,Thoothukudi,Muthulapuram,0.0,9.24,78.03
+02-01-2027,Thoothukudi,Masarpatti,0.0,9.29,78.04
+02-01-2027,Thoothukudi,Padarnthapuli,0.0,9.14,78.04
+02-01-2027,Thoothukudi,Chettikurichi,0.0,9.06,77.75
+02-01-2027,Thoothukudi,Vanaramutti,0.0,9.14,77.79
+02-01-2027,Thoothukudi,Kurumalai,0.0,9.05,77.86
+02-01-2027,Thoothukudi,Kamanaicanpatti,0.0,9.08,77.94
+02-01-2027,Thoothukudi,Akilandapuram,0.0,8.98,77.8
+02-01-2027,Thoothukudi,Ilaiyarasanenthal,0.0,9.22,77.79
+02-01-2027,Thoothukudi,Uthupattti,0.0,9.11,77.85
+02-01-2027,Thoothukudi,Kovilpatti TNDRRA ARG,0.0,9.17,77.87
+02-01-2027,Thoothukudi,Melapandiyapuram,0.0,8.86,77.94
+02-01-2027,Thoothukudi,Ottapidaram ARG,0.0,8.91,78.02
+02-01-2027,Thoothukudi,Araikulam,0.0,8.92,77.97
+02-01-2027,Thoothukudi,Naraikinaru,0.0,8.86,77.84
+02-01-2027,Thoothukudi,Pasuvanthanai,0.0,9.0,77.96
+02-01-2027,Thoothukudi,Vedanatham,0.0,8.97,78.15
+02-01-2027,Thoothukudi,Thattarmadam,0.0,8.37,77.94
+02-01-2027,Thoothukudi,Nedunkulam,0.0,8.46,77.86
+02-01-2027,Thoothukudi,Pannamparai,0.0,8.46,77.94
+02-01-2027,Thoothukudi,Seydunganallur,0.0,8.67,77.83
+02-01-2027,Thoothukudi,Cherakulam,0.0,8.57,77.82
+02-01-2027,Thoothukudi,Srivaikuntam ARG,0.4,8.63,77.91
+02-01-2027,Thoothukudi,Vallanadu,0.0,8.72,77.85
+02-01-2027,Thoothukudi,Keelathattaparai,0.0,8.8,78.03
+02-01-2027,Thoothukudi,Vagaikulam,0.0,8.74,78.0
+02-01-2027,Thoothukudi,Puthukottai (Thoothukudi),0.0,8.74,78.05
+02-01-2027,Thoothukudi,Thoothukudi TNDRRA ARG,0.0,8.8,78.14
+02-01-2027,Thoothukudi,Davispuram,0.0,8.84,78.15
+02-01-2027,Thoothukudi,Kayalpattinam,0.0,8.57,78.12
+02-01-2027,Thoothukudi,Mela Tiruchendur,0.0,8.49,78.07
+02-01-2027,Thoothukudi,Ammanpuram,0.0,8.56,78.06
+02-01-2027,Thoothukudi,Paramankurichi,0.0,8.48,78.04
+02-01-2027,Thoothukudi,Manapadu,0.0,8.37,78.06
+02-01-2027,Thoothukudi,Madhalapuram,0.0,9.27,78.22
+02-01-2027,Thoothukudi,Kadalkudi,0.0,9.21,78.24
+02-01-2027,Thoothukudi,Kulathur,0.8,9.0,78.19
+02-01-2027,Thoothukudi,Nagalapuram,0.0,9.23,78.14
+02-01-2027,Thoothukudi,Mettilpatti,0.0,9.33,78.09
+02-01-2027,Thoothukudi,Sivagnanapuram,0.0,9.06,78.09
+02-01-2027,Thoothukudi,Vembar,0.0,9.08,78.36
+02-01-2027,Thoothukudi,Surangudi,0.0,9.11,78.32
+02-01-2027,Thoothukudi,Ariyanayaki Puram,0.0,9.11,78.25
+02-01-2027,Thoothukudi,Kuralayampatti,0.0,9.12,78.2
+02-01-2027,Thoothukudi,Kayathar AWS,0.0,8.95,77.77
+02-01-2027,Tirunelveli,Kadana Nathi Dam,0.0,8.8,77.31
+02-01-2027,Tirunelveli,Vikramasingapuram,0.0,8.71,77.36
+02-01-2027,Tirunelveli,Singampatti,0.0,8.67,77.45
+02-01-2027,Tirunelveli,South Veeravanallur,0.0,8.66,77.51
+02-01-2027,Tirunelveli,Pappakudi,0.0,8.75,77.5
+02-01-2027,Tirunelveli,Kattarankulam,0.0,8.91,77.68
+02-01-2027,Tirunelveli,Manur,0.0,8.86,77.65
+02-01-2027,Tirunelveli,Vagaikulam,0.0,8.91,77.63
+02-01-2027,Tirunelveli,Devarkulam,0.0,8.96,77.63
+02-01-2027,Tirunelveli,Vanniconendal,0.0,9.0,77.63
+02-01-2027,Tirunelveli,Oochikulam,0.0,8.5,77.58
+02-01-2027,Tirunelveli,Idaiyankulam,0.0,8.58,77.58
+02-01-2027,Tirunelveli,Vadakkupachaiyar Dam,0.0,8.54,77.52
+02-01-2027,Tirunelveli,Vadakarai,0.0,8.54,77.55
+02-01-2027,Tirunelveli,Muninjipatti,0.0,8.51,77.8
+02-01-2027,Tirunelveli,Perumpathu,0.0,8.49,77.65
+02-01-2027,Tirunelveli,Panankulam,0.0,8.56,77.67
+02-01-2027,Tirunelveli,Melapattam,0.0,8.76,77.78
+02-01-2027,Tirunelveli,Muneerpallam,0.4,8.68,77.7
+02-01-2027,Tirunelveli,Kokkirakulam,0.0,8.73,77.72
+02-01-2027,Tirunelveli,Sivanthipatti,0.0,8.64,77.78
+02-01-2027,Tirunelveli,Karungulam,0.0,8.17,77.58
+02-01-2027,Tirunelveli,Erukandurai,0.0,8.19,77.65
+02-01-2027,Tirunelveli,Chettikulam,0.0,8.16,77.62
+02-01-2027,Tirunelveli,Rosemiyapuarm,0.0,8.35,77.56
+02-01-2027,Tirunelveli,Thiruvanbalapuram,0.0,8.25,77.78
+02-01-2027,Tirunelveli,Aanikulam,0.0,8.4,77.67
+02-01-2027,Tirunelveli,Valliyoor,0.0,8.39,77.61
+02-01-2027,Tirunelveli,Tisayanvillai,0.0,8.34,77.87
+02-01-2027,Tirunelveli,Kuttam,0.0,8.32,77.94
+02-01-2027,Tirunelveli,Saturangam,0.0,8.31,77.76
+02-01-2027,Tirunelveli,Idayangudi,0.0,8.31,77.88
+02-01-2027,Tirunelveli,North Vijayanarayanam,0.0,8.42,77.79
+02-01-2027,Tirunelveli,Mannarpuram,0.0,8.37,77.81
+02-01-2027,Tirunelveli,Ittamozhi,0.0,8.39,77.85
+02-01-2027,Tirunelveli,Gangaikondan Lake,0.0,8.84,77.79
+02-01-2027,Tirunelveli,Seetharpanallur,0.0,8.79,77.6
+02-01-2027,Tirunelveli,Suthamalli,0.0,8.7,77.63
+02-01-2027,Tirupathur,Nachiyarkuppam,0.0,12.73,78.71
+02-01-2027,Tirupathur,Madhanur,0.0,12.87,78.85
+02-01-2027,Tirupathur,Pachur,0.0,12.59,78.46
+02-01-2027,Tirupathur,Bandarapalli,0.0,12.57,78.5
+02-01-2027,Tirupathur,Jolarpettai,0.0,12.57,78.57
+02-01-2027,Tirupathur,Sundarampalli,0.0,12.41,78.45
+02-01-2027,Tirupathur,Koratti,0.0,12.43,78.56
+02-01-2027,Tirupathur,Jawadhu Hills,0.0,12.4,78.69
+02-01-2027,Tirupathur,SingamPalayam,0.0,12.48,78.66
+02-01-2027,Tirupathur,Tirupattur TNDRRA ARG,0.0,12.5,78.57
+02-01-2027,Tirupathur,Beemakulam,0.0,12.58,78.81
+02-01-2027,Tirupathur,Ambalur,0.0,12.67,78.56
+02-01-2027,Tirupathur,Vaniyambadi,0.0,12.68,78.62
+02-01-2027,Tiruppur,Kodumanal,0.0,11.09,77.51
+02-01-2027,Tiruppur,Avinashi (East),0.0,11.19,77.27
+02-01-2027,Tiruppur,Thirumurugan Poondi,0.0,11.16,77.31
+02-01-2027,Tiruppur,Karuvalur,0.0,11.21,77.19
+02-01-2027,Tiruppur,Punjaithamaraikulam,0.0,11.27,77.28
+02-01-2027,Tiruppur,Sevur,0.0,11.25,77.24
+02-01-2027,Tiruppur,Alangiyam,0.0,10.65,77.49
+02-01-2027,Tiruppur,Nallampalayam,0.0,10.74,77.62
+02-01-2027,Tiruppur,Kolathupalayam,0.0,10.76,77.58
+02-01-2027,Tiruppur,Dharapuram ARG,0.0,10.73,77.53
+02-01-2027,Tiruppur,Kannivadi,0.0,10.81,77.78
+02-01-2027,Tiruppur,Manurpalyam,0.0,10.81,77.33
+02-01-2027,Tiruppur,Erakampatti,0.0,10.83,77.39
+02-01-2027,Tiruppur,Kundadam ARG,0.0,10.85,77.45
+02-01-2027,Tiruppur,Madathupalayam,0.0,10.77,77.49
+02-01-2027,Tiruppur,Govindhapuram,0.0,10.71,77.42
+02-01-2027,Tiruppur,Sankarandapalayam,0.0,10.83,77.59
+02-01-2027,Tiruppur,Thottiyapalayam,0.0,10.84,77.63
+02-01-2027,Tiruppur,Thammareddipalayam,0.0,11.09,77.51
+02-01-2027,Tiruppur,Kangeyam ARG,0.0,10.99,77.53
+02-01-2027,Tiruppur,Nathakadaiyur,0.0,11.09,77.66
+02-01-2027,Tiruppur,Thittampalayam,0.0,11.1,77.56
+02-01-2027,Tiruppur,Keetapalayam,0.0,11.08,77.69
+02-01-2027,Tiruppur,Uthiyur,0.0,10.89,77.53
+02-01-2027,Tiruppur,Vellakovil ARG,0.0,10.95,77.72
+02-01-2027,Tiruppur,Uthamapalayam (Tiruppur),0.0,10.9,77.67
+02-01-2027,Tiruppur,Olappalayam,0.0,10.96,77.64
+02-01-2027,Tiruppur,Valliyarachal,0.0,11.01,77.68
+02-01-2027,Tiruppur,Madathukulam,0.0,10.56,77.36
+02-01-2027,Tiruppur,Karatholuvu,0.0,10.62,77.38
+02-01-2027,Tiruppur,Thungavi,0.0,10.63,77.33
+02-01-2027,Tiruppur,Arulpuram,0.0,11.04,77.31
+02-01-2027,Tiruppur,Panikampatti,0.0,10.97,77.25
+02-01-2027,Tiruppur,Kethanur,0.0,10.91,77.26
+02-01-2027,Tiruppur,Elavanthi,0.0,10.92,77.31
+02-01-2027,Tiruppur,Kombakadu Pudur,0.0,11.05,77.19
+02-01-2027,Tiruppur,Nallur,0.0,11.1,77.39
+02-01-2027,Tiruppur,Koduvai,0.0,10.94,77.44
+02-01-2027,Tiruppur,Kandiankoil,0.0,11.01,77.47
+02-01-2027,Tiruppur,Amaravathy Dam ARG,0.0,10.43,77.26
+02-01-2027,Tiruppur,Elayamuthur,0.0,10.49,77.3
+02-01-2027,Tiruppur,Manupatti,0.0,10.49,77.24
+02-01-2027,Tiruppur,Pallapalayam,0.0,10.53,77.22
+02-01-2027,Tiruppur,Pethappampatti,0.0,10.68,77.22
+02-01-2027,Tiruppur,Karattumadam,0.0,10.54,77.1
+02-01-2027,Tiruppur,Thirumoorthy Dam ARG,0.0,10.49,77.15
+02-01-2027,Tiruppur,Kunnathur,0.0,11.27,77.41
+02-01-2027,Tiruvallur,Porur,0.0,13.04,80.15
+02-01-2027,Tiruvallur,Morai TNDRRA ARG,0.0,13.18,80.09
+02-01-2027,Tiruvallur,Thiruninravur,0.0,13.13,80.03
+02-01-2027,Tiruvallur,Elavur,0.0,13.46,80.12
+02-01-2027,Tiruvallur,Peddikuppam,0.0,13.42,80.13
+02-01-2027,Tiruvallur,Madharpakkam,0.0,13.44,80.0
+02-01-2027,Tiruvallur,Sepedu,0.0,13.35,80.04
+02-01-2027,Tiruvallur,Naravarikuppam,0.0,13.36,80.19
+02-01-2027,Tiruvallur,Redhills TNDRRA ARG,0.0,13.2,80.19
+02-01-2027,Tiruvallur,Thirupalaivanam,0.0,13.4,80.25
+02-01-2027,Tiruvallur,Erumbi,0.0,13.12,79.4
+02-01-2027,Tiruvallur,Mappedu,0.0,13.03,79.86
+02-01-2027,Tiruvallur,Velliyur,0.0,13.22,80.01
+02-01-2027,Tiruvallur,Melnallathur TNDRRA ARG,0.0,13.09,79.91
+02-01-2027,Tiruvallur,Suryanagaram,0.0,13.2,79.57
+02-01-2027,Tiruvallur,K.G.Kandigai,0.0,13.18,79.51
+02-01-2027,Tiruvallur,Lakshmapuram,0.0,13.21,79.7
+02-01-2027,Tiruvallur,Manavur,0.0,13.1,79.8
+02-01-2027,Tiruvallur,Nallatur,0.0,13.27,79.65
+02-01-2027,Tiruvallur,Viyasapuram,0.0,13.11,79.73
+02-01-2027,Tiruvallur,Velagapuram,0.0,13.29,79.94
+02-01-2027,Tiruvallur,Gummidipoondi AWS,0.0,13.43,80.12
+02-01-2027,Tiruvallur,Periapalayam AWS,0.0,13.31,80.04
+02-01-2027,Tiruvannamalai,Agrapalayam,0.0,12.71,79.25
+02-01-2027,Tiruvannamalai,Arani ARG,0.0,12.67,79.28
+02-01-2027,Tiruvannamalai,Sathiyavijayanagaram,0.0,12.68,79.31
+02-01-2027,Tiruvannamalai,Devikapuram,0.0,12.5,79.25
+02-01-2027,Tiruvannamalai,Periya Kozhappalur,0.4,12.55,79.35
+02-01-2027,Tiruvannamalai,Nedungunam,0.0,12.46,79.37
+02-01-2027,Tiruvannamalai,Chengam ARG,0.0,12.31,78.79
+02-01-2027,Tiruvannamalai,Alaputhur,0.0,12.35,78.79
+02-01-2027,Tiruvannamalai,Nayambadi,0.0,12.38,79.01
+02-01-2027,Tiruvannamalai,Eraiyur,0.0,12.28,78.89
+02-01-2027,Tiruvannamalai,Andipatti (Tiruvannamalai),0.0,12.22,78.74
+02-01-2027,Tiruvannamalai,Elangunni,0.0,12.14,78.68
+02-01-2027,Tiruvannamalai,Pinjur,0.0,12.27,78.86
+02-01-2027,Tiruvannamalai,Aratavadi,0.0,12.23,78.8
+02-01-2027,Tiruvannamalai,Paliyapattu,0.0,12.27,78.99
+02-01-2027,Tiruvannamalai,Kanji,0.0,12.38,78.97
+02-01-2027,Tiruvannamalai,Arukavoor,0.0,12.64,79.54
+02-01-2027,Tiruvannamalai,Thethurai,0.0,12.61,79.63
+02-01-2027,Tiruvannamalai,Vaachanur,0.0,12.59,79.66
+02-01-2027,Tiruvannamalai,Arugavoor,0.0,12.69,79.51
+02-01-2027,Tiruvannamalai,Vakkadai,0.0,12.63,79.47
+02-01-2027,Tiruvannamalai,Nammiyampattu,0.0,12.68,78.99
+02-01-2027,Tiruvannamalai,Mulakaddu,0.0,12.63,78.91
+02-01-2027,Tiruvannamalai,Jamunamarathur ARG,0.0,12.6,78.89
+02-01-2027,Tiruvannamalai,Mattavettu,0.0,12.39,78.93
+02-01-2027,Tiruvannamalai,Kalasapakkam ARG,0.0,12.43,79.1
+02-01-2027,Tiruvannamalai,Padagam,0.0,12.42,79.19
+02-01-2027,Tiruvannamalai,Adamangalam,0.0,12.47,78.99
+02-01-2027,Tiruvannamalai,Kilpennathur,0.0,12.25,79.22
+02-01-2027,Tiruvannamalai,Kattumalaiynur,0.0,12.19,79.17
+02-01-2027,Tiruvannamalai,Avoor,0.0,12.13,79.2
+02-01-2027,Tiruvannamalai,Kelur,0.0,12.59,79.17
+02-01-2027,Tiruvannamalai,Mandakolathur,0.0,12.52,79.2
+02-01-2027,Tiruvannamalai,Modaiyur,0.0,12.51,79.22
+02-01-2027,Tiruvannamalai,Santhavasal,0.0,12.65,79.16
+02-01-2027,Tiruvannamalai,Padavedu,0.0,12.66,79.11
+02-01-2027,Tiruvannamalai,Alliyabad,0.0,12.66,79.2
+02-01-2027,Tiruvannamalai,Thandramapattu ARG,0.0,12.16,78.94
+02-01-2027,Tiruvannamalai,Kannakandhal,0.0,12.22,78.94
+02-01-2027,Tiruvannamalai,Thenmudiyanur,0.0,12.13,78.95
+02-01-2027,Tiruvannamalai,Thanipadi,0.0,12.11,78.84
+02-01-2027,Tiruvannamalai,Pudurchekkadi,0.0,12.04,78.81
+02-01-2027,Tiruvannamalai,Vanapuram,0.0,12.11,79.02
+02-01-2027,Tiruvannamalai,Naidumangalam,0.0,12.4,79.1
+02-01-2027,Tiruvannamalai,Thurinjapuram,0.0,12.32,79.09
+02-01-2027,Tiruvannamalai,Tiruvannamalai TNDRRA ARG,0.0,12.23,79.08
+02-01-2027,Tiruvannamalai,Veraiyur,0.0,12.09,79.13
+02-01-2027,Tiruvannamalai,Vedal,0.0,12.38,79.47
+02-01-2027,Tiruvannamalai,Mazhaiyur,0.0,12.49,79.46
+02-01-2027,Tiruvannamalai,Punnai,0.0,12.44,79.66
+02-01-2027,Tiruvannamalai,Peranamallur,0.0,12.56,79.43
+02-01-2027,Tiruvannamalai,Thellar,0.0,12.41,79.55
+02-01-2027,Tiruvannamalai,Vengunam,0.8,12.52,79.6
+02-01-2027,Tiruvannamalai,Aarasoor,0.0,12.52,79.54
+02-01-2027,Tiruvannamalai,Dusi,0.0,12.77,79.68
+02-01-2027,Tiruvannamalai,Pokkasamuthiram,0.0,12.82,79.51
+02-01-2027,Tiruvannamalai,Kunnathur,0.0,12.69,79.23
+02-01-2027,Tiruvannamalai,Cheyyar AWS,0.0,12.67,79.54
+02-01-2027,Tiruvannamalai,Thandramapattu AWS,0.0,12.16,78.94
+02-01-2027,Vellore,Melpallipattu,0.0,12.74,78.83
+02-01-2027,Vellore,Agaram,0.0,12.82,78.89
+02-01-2027,Vellore,Anaicut ARG,0.0,12.87,78.99
+02-01-2027,Vellore,Odugathur,0.0,12.77,78.88
+02-01-2027,Vellore,Pallikonda,0.0,12.91,78.94
+02-01-2027,Vellore,Ussoor,0.0,12.87,79.06
+02-01-2027,Vellore,Vizhuthonipalayam,0.0,13.05,78.91
+02-01-2027,Vellore,Kottamitta,0.0,13.04,78.86
+02-01-2027,Vellore,Valathur,0.0,12.88,78.83
+02-01-2027,Vellore,Kalpudur,0.0,12.99,79.13
+02-01-2027,Vellore,Melpadi,0.0,13.06,79.28
+02-01-2027,Vellore,Thiruvalam,0.0,12.98,79.27
+02-01-2027,Vellore,KV Kuppam,0.0,12.96,79.0
+02-01-2027,Vellore,Kalampattu,0.0,13.01,79.04
+02-01-2027,Vellore,Melpatti,0.0,12.86,78.79
+02-01-2027,Vellore,Ananthagiri,0.0,12.97,78.73
+02-01-2027,Vellore,Kaniyambadi,0.0,12.79,79.14
+02-01-2027,Vellore,Thuthipet,0.0,12.86,79.12
+02-01-2027,Vellore,Melmonavur,0.0,12.92,79.09
+02-01-2027,Vellore,Katpadi AWS,0.0,12.97,79.13
+02-01-2027,Vellore,Virupakshipuram,0.0,12.89,79.14
+02-01-2027,Villupuram,Chittampoondi,0.0,12.19,79.42
+02-01-2027,Villupuram,Gingee ARG,0.0,12.25,79.42
+02-01-2027,Villupuram,Mel Ollakkur,0.0,12.34,79.49
+02-01-2027,Villupuram,Pazhavalam,0.0,12.14,79.27
+02-01-2027,Villupuram,Semmedu ARG,0.0,12.24,79.28
+02-01-2027,Villupuram,Vallam (Villupuram),0.0,12.25,79.52
+02-01-2027,Villupuram,Vasanthakrishnapuram,0.0,12.03,79.19
+02-01-2027,Villupuram,Kandachipuram,0.0,12.04,79.31
+02-01-2027,Villupuram,Mugaiyur,0.0,11.98,79.31
+02-01-2027,Villupuram,Birammadesam,0.0,12.2,79.78
+02-01-2027,Villupuram,Marakkanam ARG,0.0,12.19,79.94
+02-01-2027,Villupuram,Siruvadi,0.0,12.21,79.84
+02-01-2027,Villupuram,Avalurpet,0.0,12.34,79.24
+02-01-2027,Villupuram,Nolambai,0.0,12.44,79.33
+02-01-2027,Villupuram,Edapattu,0.0,12.42,79.24
+02-01-2027,Villupuram,Thorapadi,0.0,12.31,79.32
+02-01-2027,Villupuram,Sathampadi,0.0,12.37,79.36
+02-01-2027,Villupuram,Arasur,0.0,11.84,79.43
+02-01-2027,Villupuram,Sithalingamadam,0.0,11.93,79.28
+02-01-2027,Villupuram,Pennaivalam,0.0,11.88,79.29
+02-01-2027,Villupuram,Thiruvennainallur ARG,0.0,11.87,79.37
+02-01-2027,Villupuram,Marangiyur,0.0,11.92,79.37
+02-01-2027,Villupuram,Avanipur,0.0,12.28,79.82
+02-01-2027,Villupuram,Mailam TNDRRA ARG,0.0,12.13,79.62
+02-01-2027,Villupuram,Pallipakkam,0.0,12.29,79.74
+02-01-2027,Villupuram,Kotteripattu,0.0,12.16,79.6
+02-01-2027,Villupuram,Perani,0.0,12.12,79.55
+02-01-2027,Villupuram,Ommandur,0.0,12.16,79.69
+02-01-2027,Villupuram,Tindivanam ARG,0.0,12.21,79.64
+02-01-2027,Villupuram,Vadasiruvalur,0.0,12.33,79.58
+02-01-2027,Villupuram,Melpakkam,0.0,12.28,79.66
+02-01-2027,Villupuram,Kiliyanur,0.0,12.11,79.74
+02-01-2027,Villupuram,Nemili (Villupuram),0.0,12.05,79.65
+02-01-2027,Villupuram,Karattai,0.0,12.13,79.82
+02-01-2027,Villupuram,Vanur,0.0,12.02,79.73
+02-01-2027,Villupuram,Mathur,0.0,12.04,79.84
+02-01-2027,Villupuram,Poothurai,0.0,11.97,79.76
+02-01-2027,Villupuram,Kakkanur,0.0,12.03,79.39
+02-01-2027,Villupuram,Anniyur,0.0,12.07,79.4
+02-01-2027,Villupuram,Nangathur,0.0,12.12,79.42
+02-01-2027,Villupuram,Vembi,0.0,12.07,79.47
+02-01-2027,Villupuram,Esalam,0.0,12.11,79.51
+02-01-2027,Villupuram,Radhapuram,0.0,12.0,79.59
+02-01-2027,Villupuram,Pakkiripalayam,0.0,11.98,79.7
+02-01-2027,Villupuram,Mundiyampakkam ARG,0.0,12.0,79.52
+02-01-2027,Villupuram,Pakkam,0.0,11.86,79.68
+02-01-2027,Villupuram,Sorappur,0.0,11.85,79.64
+02-01-2027,Villupuram,Kanai,0.0,11.96,79.42
+02-01-2027,Villupuram,Valavanur,0.0,11.92,79.58
+02-01-2027,Villupuram,Villupuram ARG,0.0,11.93,79.48
+02-01-2027,Villupuram,Melmalaiyanur,0.0,12.34,79.33
+02-01-2027,Villupuram,Vikravandi,0.0,12.04,79.54
+02-01-2027,Villupuram,Vellazhankuppam,0.0,11.86,79.68
+02-01-2027,Virudhunagar,Reddiapatti,0.0,9.43,78.21
+02-01-2027,Virudhunagar,Pandalgudi,0.0,9.39,78.1
+02-01-2027,Virudhunagar,Amanakunatham,0.0,9.46,78.05
+02-01-2027,Virudhunagar,Paralachi,0.0,9.34,78.27
+02-01-2027,Virudhunagar,Kalkurichi,0.0,9.6,78.1
+02-01-2027,Virudhunagar,Aviyur,0.0,9.75,78.09
+02-01-2027,Virudhunagar,Kariyapatti ARG,0.0,9.67,78.1
+02-01-2027,Virudhunagar,Mallankinaru,0.0,9.6,78.06
+02-01-2027,Virudhunagar,Mudukankulam,0.0,9.66,78.2
+02-01-2027,Virudhunagar,Cholapuram,0.0,9.37,77.56
+02-01-2027,Virudhunagar,Rajapalayam ARG,0.0,9.46,77.55
+02-01-2027,Virudhunagar,Karisalpatti,0.0,9.26,77.86
+02-01-2027,Virudhunagar,Chinnakamanpatti,0.0,9.41,77.87
+02-01-2027,Virudhunagar,Sattur Taluk Office,0.0,9.35,77.92
+02-01-2027,Virudhunagar,Mangalam,0.0,9.57,77.76
+02-01-2027,Virudhunagar,Kamanayakkanpatti,0.0,9.61,77.8
+02-01-2027,Virudhunagar,Thayilpatti,0.0,9.38,77.8
+02-01-2027,Virudhunagar,Sivakasi,0.0,9.46,77.78
+02-01-2027,Virudhunagar,Malli,0.0,9.5,77.69
+02-01-2027,Virudhunagar,Venkateswarapuram,0.0,9.54,77.62
+02-01-2027,Virudhunagar,Shenbakathoppu (Virdhunagar),0.0,9.54,77.56
+02-01-2027,Virudhunagar,Pulvaikarai,0.0,9.71,78.22
+02-01-2027,Virudhunagar,Irunchirai,0.0,9.64,78.34
+02-01-2027,Virudhunagar,Theli,0.0,9.65,78.38
+02-01-2027,Virudhunagar,Andiyenthal,0.0,9.59,78.37
+02-01-2027,Virudhunagar,Tiruchuli ARG,0.0,9.54,78.2
+02-01-2027,Virudhunagar,Sethupuram,0.0,9.49,78.26
+02-01-2027,Virudhunagar,Alangulam (Virudhunagar),0.0,9.37,77.68
+02-01-2027,Virudhunagar,Sankarapandiyapuram,0.0,9.29,77.79
+02-01-2027,Virudhunagar,Amathur,0.0,9.56,77.86
+02-01-2027,Virudhunagar,Sankaralingapuram,0.0,9.51,77.89
+02-01-2027,Virudhunagar,Chinnamoopanpatti,0.0,9.6,77.95
+02-01-2027,Virudhunagar,Kottaiyur,0.0,9.65,77.7
+02-01-2027,Virudhunagar,Watrap ARG,0.0,9.64,77.63
+02-01-2027,Virudhunagar,Sattur AWS,0.0,9.36,77.92
